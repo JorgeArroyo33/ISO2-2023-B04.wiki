@@ -1,4 +1,4 @@
-Welcome to the ISO2-2023-B04 wiki!
+# Welcome to the ISO2-2023-B04 wiki!
 
 Nuestro equipo esta compuesto por los siguientes miembros
 
