@@ -9,7 +9,17 @@ En esta reunión realizamos las siguientes actividades:
 
 La reunión duro 1:30 horas y asistió todo el equipo 
 
-# REUNIÓN #x (xx/xx/xxxx)
+# REUNIÓN #2 (30/10/2023)
+
+En esta reunión realizamos las siguientes actividades:
+* Comentamos entre todos los requisitos funcionales para ver los distintos puntos de vista del equipo. 
+* Nos repartimos nuevas tareas para realizar en grupos y así avanzar de forma paralela. Las tareas fueron las siguientes:
+  * Especificación detallada de cada requisito funcional 
+  * Mapeo de los requisitos funcionales a casos de uso
+  * Familiarización del uso de GitHub junto al entorno eclipse
+  * Planificación de los casos de usos
+
+La reunión duro 1 hora y asistió todo el equipo 
 
 # REUNIÓN #x (xx/xx/xxxx)
 
