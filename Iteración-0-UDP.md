@@ -7,7 +7,7 @@ Nuestro equipo de trabajo se dividió en 3 subgrupos donde cada subgrupo realiza
 
 Para organizar nuestro proyecto decidimos asignar lo siguiente a los diferentes roles:
 
-* Secretario : Encargada de la documentación.
+* Secretario : Encargado de la documentación.
 * Jefe de proyecto : Encargado de tomar las decisiones del proyecto en caso de duda.
 * Aunque en ocasiones especiales donde necesitamos los puntos de vista del equipo entero nos reunimos para tomar decisiones conjuntas 
 
