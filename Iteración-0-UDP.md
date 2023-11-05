@@ -36,7 +36,13 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.01`: Login. Proceso de identificación en el que se necesitarán unas credenciales válidas. Servirá para distinguir a los distintos tipos de usuarios.
 
-* `RF.02`: Autenticar. Proceso de validación por parte del servidor en el que se comprueba que las credenciales del usuario sean correctas.
+* `RF.02`: Autenticar. Proceso de validación por parte del servidor en el que se comprueba que las credenciales del usuario sean correctas.  
+
+##### Mapeado U:  
+| RF#    | CDU  | Prioridad | Iteración | Definición |
+|--------|------|-----------|-----------|------------|
+| RF.U.01| CDU1 |           |           | Login      |
+
 
 #### **Requisitos funcionales de los organizadores de evento (y los de sistema que sean necesarios):**
 
