@@ -27,6 +27,9 @@ Los asistentes de eventos asistirán a los distintos tipos de eventos organizado
 #### Servidor (S):
 Al tratarse de una aplicación cliente-servidor, se deberán definir y especificar los requisitos necesarios del servidor para que la aplicación funcione correctamente. En la especificación de los requisitos, aquellos que contengan una estructura similar a `RF.S.X`, se referirán al servidor.
 
+Para cada uno de los diferentes actores, hemos distinguido diferentes casos de uso, los cuáles están mapeados en el apartado de cada actor. 
+Al final se encontrará el mapeado con los grupos funcionales, que relaciona los casos de uso de cada actor con el sistema.
+
 ### 2.1. Explicación de los Requisitos
 
 #### **Requisitos funcionales de todos los usuarios:**
@@ -61,7 +64,20 @@ Al tratarse de una aplicación cliente-servidor, se deberán definir y especific
 
 * `RF.O.07`: Gestionar consulta. El organizador podrá realizar consultas parametrizables (según alumnos, fechas…). Podrá realizar diferentes tipos de listados (alumnos que han asistido a un determinado evento, listar todos los eventos a los que ha asistido un determinado alumno, eventos que ha organizado, media de asistentes a un determinado evento, consultar la falta de asistencias de un determinado alumno a los diferentes tipos de eventos y consultar el grado de satisfacción de los asistentes con un determinado evento).
 
-* `RF.S.07`: Devolver/retornar resultados consultas.
+* `RF.S.07`: Devolver/retornar resultados consultas.  
+
+##### Mapeado O:
+
+| RF#    | CDU   | Prioridad | Iteración | Definición                    |
+|--------|-------|-----------|-----------|-------------------------------|
+| RF.O.01| CDU3  |           |           | Gestionar eventos             |           
+| RF.O.02| CDU4  |           |           | Abrir eventos                 |
+| RF.O.03| CDU5  |           |           | Solicitar generación de certificados| 
+| RF.O.04| CDU5  |           |           | Firmar digitalmente certificados |
+| RF.O.05| CDU6  |           |           | Solicitar encuesta de calidad | 
+| RF.O.06| CDU7  |           |           | Gestionar encuesta de calidad | 
+| RF.O.07| CDU8  |           |           | Gestionar consulta           | 
+
 
 #### **Requisitos funcionales de los gestores de evento (y los de sistema que sean necesarios):**
 
@@ -71,7 +87,14 @@ Al tratarse de una aplicación cliente-servidor, se deberán definir y especific
 
 * `RF.GE.02`: Solicitar informes. El gestor podrá solicitar informes al sistema de una determinada actividad (organizativa, asistencial o encuesta de calidad).
 
-* `RF.S.09`: Generar informes de los distintos tipos. El sistema generará el tipo de informe que haya solicitado el gestor.
+* `RF.S.09`: Generar informes de los distintos tipos. El sistema generará el tipo de informe que haya solicitado el gestor.  
+
+##### Mapeado GE:
+| RF#     | CDU   | Prioridad | Iteración | Definición              |
+|---------|-------|-----------|-----------|------------------------|
+| RF.GE.01| CDU9  |           |           | Asignar persona a curso|
+| RF.GE.02| CDU10 |           |           | Solicitar informes     |
+
 
 #### **Requisitos funcionales de los asistentes de evento (y los de sistema que sean necesarios):**
 
@@ -85,7 +108,51 @@ Al tratarse de una aplicación cliente-servidor, se deberán definir y especific
 
 * `RF.AE.04`: Confirmación de llegada del certificado. Una vez el asistente haya recibido su certificado, este deberá poder confirmar su correcta llegada.
 
-* `RF.S.11`: Confirmación de la llegada correcta del certificado. El sistema confirmará de vuelta, cerrando así el proceso de solicitud del certificado de asistencia.
+* `RF.S.11`: Confirmación de la llegada correcta del certificado. El sistema confirmará de vuelta, cerrando así el proceso de solicitud del certificado de asistencia.  
+
+##### Mapeado AE:
+
+| RF#     | CDU   | Prioridad | Iteración | Definición                              |
+|---------|-------|-----------|-----------|----------------------------------------|
+| RF.AE.01| CDU11 |           |           | Gestionar calendario eventos            |
+| RF.AE.02| CDU12 |           |           | Consultar eventos disponibles            |
+| RF.AE.03| CDU13 |           |           | Solicitar certificados de asistencia    |
+| RF.AE.04| CDU13 |           |           | Confirmación de llegada del certificado |
+| RF.AE.05| CDU14 |           |           | Confirmación de asistencia (QR, num, bluetooth) |  
+
+
+#### Mapeado de los requisitos funcionales del sistema (enlaces a los diferentes actores):
+
+| RF#     | CDU   | Prioridad | Iteración | Definición                                    |
+|---------|-------|-----------|-----------|----------------------------------------------|
+| RF.S.01 | CDU2  |           |           | [Autenticar](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-todos-los-usuarios)                                    |
+| RF.S.02 | CDU15 |           |           | [Generar certificado firmado ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
+| RF.S.03 | CDU16 |           |           | [Enviar certificado a alumno ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
+| RF.S.04 | CDU16 |           |           | [Almacenar certificado ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                         |
+| RF.S.05 | CDU17 |           |           | [Generar encuesta ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                             |
+| RF.S.06 | CDU18 |           |           | [Gestionar encuesta  ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                          |
+| RF.S.07 | CDU19 |           |           | [Devolver resultado consultas](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
+| RF.S.08 | CDU20 |           |           | [Asignar persona a curso](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-gestores-de-evento-y-los-de-sistema-que-sean-necesarios)                       |
+| RF.S.09 | CDU21 |           |           | [Generar informes  ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-gestores-de-evento-y-los-de-sistema-que-sean-necesarios)                            |
+| RF.S.10 | CDU22 |           |           | [Actualizar calendario personal](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-asistentes-de-evento-y-los-de-sistema-que-sean-necesarios)                |
+| RF.S.11 | CDU16 |           |           | [Confirmación de llegada correcta (ACK) ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-asistentes-de-evento-y-los-de-sistema-que-sean-necesarios)      |
+| RF.S.12 | CDU23 |           |           | Generar código QR                             |
+| RF.S.13 | CDU24 |           |           | Registrar asistencia de usuarios             |
+
+#### Mapeado de los casos de uso (CDU) en grupos funcionales (GF):  
+
+| GF#  | CDU               | Definición                        |
+|------|-------------------|----------------------------------|
+| GF1  | CDU1, CDU2        | Iniciar Sesión                    |
+| GF2  | CDU5, CDU15       | Generar Certificados              |
+| GF3  | CDU6, CDU17       | Generar encuestas de calidad      |
+| GF4  | CDU7, CDU18       | Gestión de encuestas de calidad   |
+| GF5  | CDU8, CDU19       | Consultas                         |
+| GF6  | CDU9, CDU20       | Asignación persona a curso        |
+| GF7  | CDU10, CDU21      | Petición de informes              |
+| GF8  | CDU11, CDU22      | Calendario eventos                |
+| GF9  | CDU13, CDU16      | Certificados de asistencia        |
+| GF10 | CDU23, CDU14, CDU24 | Registro de asistencia           |
 
 
 ##  3. Diagrama de casos de uso
