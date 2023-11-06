@@ -170,6 +170,15 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 Para la estimación de tiempo nos hemos basado en experiencias de proyectos anteriores y teniendo en cuenta que estamos trabajando en grupos de mas de una persona, hemos supuesto que la duración de cada iteración será menor. Vamos a planificar las estimaciones de tiempo para los distintos sistemas:
 
+
+[usuarios:](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-todos-los-usuarios)
+
+| Iteración  | GF    | Rf             | CDU             |  Definición                       | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+|------------|-------|------------------|-----------------|---------------------------------|------------|----------|--------|----------------|---------|
+| It1        |GF1    | RF.U.01  RF.U.02 | CD1 CD2       | Login y autenticar                 |            |          |        |                |         |
+
+
+
 [Organizadores de eventos (O):](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#organizadores-de-eventos-o)
 
 | Iteración  | GF    | Rf             | CDU             |  Definición                       | Requisitos | Análisis | Diseño | Implementación | Pruebas |
@@ -180,5 +189,42 @@ Para la estimación de tiempo nos hemos basado en experiencias de proyectos ante
 | It5        |GF1    | RF.O.05     | CD6       | Solicitar encuesta calidad               |            |          |        |                |         |
 | It6        |GF1    | RF.O.06     | CD7       | Gestionar encuesta calidad                |            |          |        |                |         |
 | It7        |GF1    | RF.O.07     | CD8       | Gestionar Consulta                    |            |          |        |                |         |
+
+[Gestores de evento (GE):](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#gestores-de-evento-ge)
+
+| Iteración  | GF    | Rf             | CDU             |  Definición                       | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+|------------|-------|----------------|-----------------|-----------------------------------|------------|----------|--------|----------------|---------|
+| It8        |GF1    | RF.GE.01       | CD9             | Asignar persona curso                      |            |          |        |                |         
+| It9        |GF1    | RF.GE.02       | CD10            | Solicitar informes                     |            |          |        |                |         |
+
+
+[Asistentes de eventos (AE):](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#asistentes-de-eventos-ae)
+
+| Iteración  | GF    | Rf             | CDU             |  Definición                       | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+|------------|-------|----------------|-----------------|-----------------------------------|------------|----------|--------|----------------|---------|
+| It10       |GF1    | RF.AE.01       | CD11            | Gestionar calendario eventos      |            |          |        |                |         |
+| It11       |GF1    | RF.AE.02       | CD12       | Consultar eventos disponibles          |            |          |        |                |         |
+| It12       |GF1    | RF.AE.05     | CD14       | Confirmación asistencia                  |            |          |        |                |         |
+| It13       |GF1    | RF.AE.03,RF.AE.04| CD13  | Solicitar certificado asistencia (ACK)    |            |          |        |                |         |
+
+
+[Servidor (S):](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#servidor-s)
+
+
+| Iteración  | GF    | Rf             | CDU             |  Definición                       | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+|------------|-------|----------------|-----------------|-----------------------------------|------------|----------|--------|----------------|---------|
+| It1        |GF1    | RF.S.01      | CD2            | Autenticar      |            |          |        |                |         |
+| It4        |GF1    | RF.S.02      | CD15       | Generar certificado firmado          |            |          |        |                |         |
+| It5        |GF1    | RF.S.05      | CD17       | Generar Encuesta          |            |          |        |                |         |
+| It6        |GF1    | RF.S.06      | CD18       | Gestionar encuesta          |            |          |        |                |         |
+| It7        |GF1    | RF.S.07      | CD19       | Devolver resultado consulta         |            |          |        |                |         |
+| It8        |GF1    | RF.S.08      | CD20       | Asignar persona a curso          |            |          |        |                |         |
+| It9        |GF1    | RF.S.09      | CD21       | Generar informes          |            |          |        |                |         |
+| It10       |GF1    | RF.S.10      | CD22       | Actualizar calendario personal          |            |          |        |                |         |
+| It12       |GF1    | RF.S.12 RF.S.13    | CD23 CD24   | Generar QR y registrar asistencia |            |          |        |                |         |
+| It13       |GF1    | RF.S.03 RF.S.04 RF.S.11   | CD16    | Enviar almacenar y confirmar certificado|            |          |        |                |         
+
+
+
 
 
