@@ -42,6 +42,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | RF#    | CDU  | Prioridad | Iteración | Definición |
 |--------|------|-----------|-----------|------------|
 | RF.U.01| CDU1 |           |           | Login      |
+| RF.U.02| CDU2 |           |           | Autenticar      |
 
 
 #### **Requisitos funcionales de los organizadores de evento (y los de sistema que sean necesarios):**
