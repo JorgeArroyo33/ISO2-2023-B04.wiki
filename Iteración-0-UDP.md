@@ -167,3 +167,18 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 ## 4. Consideraciones importantes
 
 ## 5. Estimación de tiempo 
+
+Para la estimación de tiempo nos hemos basado en experiencias de proyectos anteriores y teniendo en cuenta que estamos trabajando en grupos de mas de una persona, hemos supuesto que la duración de cada iteración será menor. Vamos a planificar las estimaciones de tiempo para los distintos sistemas:
+
+[Organizadores de eventos (O):](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#organizadores-de-eventos-o)
+
+| Iteración  | GF    | Rf             | CDU             |  Definición                       | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+|------------|-------|----------------|-----------------|-----------------------------------|------------|----------|--------|----------------|---------|
+| It2        |GF1    | RF.O.02        | CD4             | Abrir evento                      |            |          |        |                |         |
+| It3        |GF1    | RF.O.01        | CD3        | Gestionar eventos                      |            |          |        |                |         |
+| It4        |GF1    | RF.O.03,RF.O.04| CD5    | Solicitar y firmar certificados           |            |          |        |                |         |
+| It5        |GF1    | RF.O.05     | CD6       | Solicitar encuesta calidad               |            |          |        |                |         |
+| It6        |GF1    | RF.O.06     | CD7       | Gestionar encuesta calidad                |            |          |        |                |         |
+| It7        |GF1    | RF.O.07     | CD8       | Gestionar Consulta                    |            |          |        |                |         |
+
+
