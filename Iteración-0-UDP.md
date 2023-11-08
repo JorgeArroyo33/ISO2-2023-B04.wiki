@@ -100,7 +100,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | RF#     | CDU   | Prioridad | Iteración | Definición              |
 |---------|-------|-----------|-----------|------------------------|
 | RF.GE.01| CDU9  |     3      | 8          | Asignar persona a curso|
-| RF.GE.02| CDU10 |     4      | 9          | Solicitar informes     |
+| RF.GE.02| CDU10 |     5      | 9          | Solicitar informes     |
 
 
 #### **Requisitos funcionales de los asistentes de evento (y los de sistema que sean necesarios):**
@@ -121,11 +121,11 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 | RF#     | CDU   | Prioridad | Iteración | Definición                              |
 |---------|-------|-----------|-----------|----------------------------------------|
-| RF.AE.01| CDU11 |           |   10        | Gestionar calendario eventos            |
-| RF.AE.02| CDU12 |           |   11        | Consultar eventos disponibles            |
+| RF.AE.01| CDU11 |     5     |   10        | Gestionar calendario eventos            |
+| RF.AE.02| CDU12 |     5      |   11        | Consultar eventos disponibles            |
 | RF.AE.03| CDU13 |    4      |   13        | Solicitar certificados de asistencia    |
-| RF.AE.04| CDU13 |           |   13        | Confirmación de llegada del certificado |
-| RF.AE.05| CDU14 |           |   12        | Confirmación de asistencia (QR, num, bluetooth) |  
+| RF.AE.04| CDU13 |     5      |   13        | Confirmación de llegada del certificado |
+| RF.AE.05| CDU14 |      5     |   12        | Confirmación de asistencia (QR, num, bluetooth) |  
 
 
 #### Mapeado de los requisitos funcionales del sistema (enlaces a los diferentes actores):
