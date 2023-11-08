@@ -132,19 +132,19 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 | RF#     | CDU   | Prioridad | Iteración | Definición                                    |
 |---------|-------|-----------|-----------|----------------------------------------------|
-| RF.S.01 | CDU2  |           |   1        | [Autenticar](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-todos-los-usuarios)                                    |
-| RF.S.02 | CDU15 |           |   4        | [Generar certificado firmado ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
-| RF.S.03 | CDU16 |          |  13         | [Enviar certificado a alumno ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
-| RF.S.04 | CDU16 |           |  13         | [Almacenar certificado ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                         |
-| RF.S.05 | CDU17 |           |   5        | [Generar encuesta ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                             |
-| RF.S.06 | CDU18 |           |   6        | [Gestionar encuesta  ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                          |
-| RF.S.07 | CDU19 |           |   7        | [Devolver resultado consultas](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
-| RF.S.08 | CDU20 |           |  8         | [Asignar persona a curso](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-gestores-de-evento-y-los-de-sistema-que-sean-necesarios)                       |
-| RF.S.09 | CDU21 |           |  9         | [Generar informes  ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-gestores-de-evento-y-los-de-sistema-que-sean-necesarios)                            |
-| RF.S.10 | CDU22 |          | 10         | [Actualizar calendario personal](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-asistentes-de-evento-y-los-de-sistema-que-sean-necesarios)                |
-| RF.S.11 | CDU16 |          | 13          | [Confirmación de llegada correcta (ACK) ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-asistentes-de-evento-y-los-de-sistema-que-sean-necesarios)      |
-| RF.S.12 | CDU23 |           |  12         | Generar código QR                             |
-| RF.S.13 | CDU24 |           |  12         | Registrar asistencia de usuarios             |
+| RF.S.01 | CDU2  |    1      |   1        | [Autenticar](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-todos-los-usuarios)                                    |
+| RF.S.02 | CDU15 |     5     |   4        | [Generar certificado firmado ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
+| RF.S.03 | CDU16 |     5    |  13         | [Enviar certificado a alumno ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
+| RF.S.04 | CDU16 |     5     |  13         | [Almacenar certificado ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                         |
+| RF.S.05 | CDU17 |     5     |   5        | [Generar encuesta ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                             |
+| RF.S.06 | CDU18 |     6      |   6        | [Gestionar encuesta  ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                          |
+| RF.S.07 | CDU19 |      5     |   7        | [Devolver resultado consultas](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
+| RF.S.08 | CDU20 |      3     |  8         | [Asignar persona a curso](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-gestores-de-evento-y-los-de-sistema-que-sean-necesarios)                       |
+| RF.S.09 | CDU21 |     5      |  9         | [Generar informes  ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-gestores-de-evento-y-los-de-sistema-que-sean-necesarios)                            |
+| RF.S.10 | CDU22 |     5     | 10         | [Actualizar calendario personal](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-asistentes-de-evento-y-los-de-sistema-que-sean-necesarios)                |
+| RF.S.11 | CDU16 |     5     | 13          | [Confirmación de llegada correcta (ACK) ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-asistentes-de-evento-y-los-de-sistema-que-sean-necesarios)      |
+| RF.S.12 | CDU23 |     4    |  12         | Generar código QR                             |
+| RF.S.13 | CDU24 |     4     |  12         | Registrar asistencia de usuarios             |
 
 #### Mapeado de los casos de uso (CDU) en grupos funcionales (GF):  
 
