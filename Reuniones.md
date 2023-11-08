@@ -21,7 +21,17 @@ En esta reunión realizamos las siguientes actividades:
 
 La reunión duro 1 hora y asistió todo el equipo 
 
-# REUNIÓN #x (xx/xx/xxxx)
+# REUNIÓN #x (08/11/2023)
+
+En esta reunión pusimos en común todo lo que habíamos hecho en cada grupo para así discutir las dudas que hayan podido surgir en cada grupo.
+Entre todos nos dimos cuenta de que las prioridades de los casos de usos teníamos que modificarlas por lo que reabrimos el issue de la planificación:
+[Planificación de los casos de uso #10](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/10), además modificamos las iteraciones y la planificación teniendo en cuenta las nuevas prioridades 
+
+Luego comenzamos a repartir las siguientes tareas para ponernos a trabajar en grupos, estas tareas fueron:
+ * [Diagramas de casos de uso](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/13) 
+ * [Configuración de las Issues y ramas](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/12) 
+ * [Configuración del plan de versiones](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/11)
+
 
 # REUNIÓN #x (xx/xx/xxxx)
 
