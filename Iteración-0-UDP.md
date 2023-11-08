@@ -75,15 +75,15 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 ##### Mapeado O:
 
-| RF#    | CDU   | Prioridad | Iteración | Definición                    |
-|--------|-------|-----------|-----------|-------------------------------|
-| RF.O.01| CDU3  |   3        |   3        | Gestionar eventos             |           
-| RF.O.02| CDU4  |  2         |   2       | Abrir eventos                 |
-| RF.O.03| CDU5  |     3      |  4        | Solicitar generación de certificados| 
-| RF.O.04| CDU5  |     3      |    4       | Firmar digitalmente certificados |
-| RF.O.05| CDU6  |      3     |    5       | Solicitar encuesta de calidad | 
-| RF.O.06| CDU7  |       4    |      6     | Gestionar encuesta de calidad | 
-| RF.O.07| CDU8  |     3      |     7      | Gestionar consulta           | 
+| RF#    | CDU   | Prioridad | Iteración  | Definición                    |
+|--------|-------|-----------|------------|-------------------------------|
+| RF.O.01| CDU3  |     3      |    3      | Gestionar eventos             |           
+| RF.O.02| CDU4  |     2      |    2      | Abrir eventos                 |
+| RF.O.03| CDU5  |     3      |    4      | Solicitar generación de certificados| 
+| RF.O.04| CDU5  |     3      |    4      | Firmar digitalmente certificados |
+| RF.O.05| CDU6  |     3      |    5      | Solicitar encuesta de calidad | 
+| RF.O.06| CDU7  |     4      |    6      | Gestionar encuesta de calidad | 
+| RF.O.07| CDU8  |     3      |    7      | Gestionar consulta           | 
 
 
 #### **Requisitos funcionales de los gestores de evento (y los de sistema que sean necesarios):**
@@ -121,11 +121,11 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 | RF#     | CDU   | Prioridad | Iteración | Definición                              |
 |---------|-------|-----------|-----------|----------------------------------------|
-| RF.AE.01| CDU11 |      7     |   10        | Gestionar calendario eventos            |
-| RF.AE.02| CDU12 |      8     |   11        | Consultar eventos disponibles            |
-| RF.AE.03| CDU13 |      10     |   13        | Solicitar certificados de asistencia    |
-| RF.AE.04| CDU13 |      10     |   13        | Confirmación de llegada del certificado |
-| RF.AE.05| CDU14 |      9     |   12        | Confirmación de asistencia (QR, num, bluetooth) |  
+| RF.AE.01| CDU11 |      4     |   10        | Gestionar calendario eventos            |
+| RF.AE.02| CDU12 |      5     |   11        | Consultar eventos disponibles            |
+| RF.AE.03| CDU13 |      7     |   13        | Solicitar certificados de asistencia    |
+| RF.AE.04| CDU13 |      7     |   13        | Confirmación de llegada del certificado |
+| RF.AE.05| CDU14 |      6     |   12        | Confirmación de asistencia (QR, num, bluetooth) |  
 
 
 #### Mapeado de los requisitos funcionales del sistema (enlaces a los diferentes actores):
