@@ -121,11 +121,11 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 | RF#     | CDU   | Prioridad | Iteración | Definición                              |
 |---------|-------|-----------|-----------|----------------------------------------|
-| RF.AE.01| CDU11 |      8     |   10        | Gestionar calendario eventos            |
-| RF.AE.02| CDU12 |      9     |   11        | Consultar eventos disponibles            |
-| RF.AE.03| CDU13 |      11     |   13        | Solicitar certificados de asistencia    |
-| RF.AE.04| CDU13 |      11     |   13        | Confirmación de llegada del certificado |
-| RF.AE.05| CDU14 |      10     |   12        | Confirmación de asistencia (QR, num, bluetooth) |  
+| RF.AE.01| CDU11 |      7     |   10        | Gestionar calendario eventos            |
+| RF.AE.02| CDU12 |      8     |   11        | Consultar eventos disponibles            |
+| RF.AE.03| CDU13 |      10     |   13        | Solicitar certificados de asistencia    |
+| RF.AE.04| CDU13 |      10     |   13        | Confirmación de llegada del certificado |
+| RF.AE.05| CDU14 |      9     |   12        | Confirmación de asistencia (QR, num, bluetooth) |  
 
 
 #### Mapeado de los requisitos funcionales del sistema (enlaces a los diferentes actores):
