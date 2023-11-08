@@ -21,7 +21,7 @@ En esta reunión realizamos las siguientes actividades:
 
 La reunión duro 1 hora y asistió todo el equipo 
 
-# REUNIÓN #x (08/11/2023)
+# REUNIÓN #3 (08/11/2023)
 
 En esta reunión pusimos en común todo lo que habíamos hecho en cada grupo para así discutir las dudas que hayan podido surgir en cada grupo.
 Entre todos nos dimos cuenta de que las prioridades de los casos de usos teníamos que modificarlas por lo que reabrimos el issue de la planificación:
