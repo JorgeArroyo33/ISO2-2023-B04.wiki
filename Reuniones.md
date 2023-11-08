@@ -32,6 +32,8 @@ Luego comenzamos a repartir las siguientes tareas para ponernos a trabajar en gr
  * [Configuración de las Issues y ramas](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/12) 
  * [Configuración del plan de versiones](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/11)
 
+La reunión duro 1 hora y asistió todo el equipo 
+
 
 # REUNIÓN #x (xx/xx/xxxx)
 
