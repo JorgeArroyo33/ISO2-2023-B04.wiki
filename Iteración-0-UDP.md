@@ -83,7 +83,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | RF.O.04| CDU5  |     3      |    4       | Firmar digitalmente certificados |
 | RF.O.05| CDU6  |      3     |    5       | Solicitar encuesta de calidad | 
 | RF.O.06| CDU7  |       4    |      6     | Gestionar encuesta de calidad | 
-| RF.O.07| CDU8  |     5      |     7      | Gestionar consulta           | 
+| RF.O.07| CDU8  |     3      |     7      | Gestionar consulta           | 
 
 
 #### **Requisitos funcionales de los gestores de evento (y los de sistema que sean necesarios):**
