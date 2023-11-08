@@ -41,7 +41,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 ##### Mapeado U:  
 | RF#    | CDU  | Prioridad | Iteración | Definición |
 |--------|------|-----------|-----------|------------|
-| RF.U.01| CDU1 |  1          |    1        | Login      |
+| RF.U.01| CDU1 |  1          |    1        | Login  |
 
 
 
@@ -99,8 +99,8 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 ##### Mapeado GE:
 | RF#     | CDU   | Prioridad | Iteración | Definición              |
 |---------|-------|-----------|-----------|------------------------|
-| RF.GE.01| CDU9  |     5      | 8          | Asignar persona a curso|
-| RF.GE.02| CDU10 |     6      | 9          | Solicitar informes     |
+| RF.GE.01| CDU9  |     3      | 8          | Asignar persona a curso|
+| RF.GE.02| CDU10 |     4      | 9          | Solicitar informes     |
 
 
 #### **Requisitos funcionales de los asistentes de evento (y los de sistema que sean necesarios):**
