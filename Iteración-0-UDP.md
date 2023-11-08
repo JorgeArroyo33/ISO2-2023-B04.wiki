@@ -34,9 +34,9 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 #### **Requisitos funcionales de todos los usuarios:**
 
-* `RF.01`: Login. Proceso de identificación en el que se necesitarán unas credenciales válidas. Servirá para distinguir a los distintos tipos de usuarios.
+* `RF.U.01`: Login. Proceso de identificación en el que se necesitarán unas credenciales válidas. Servirá para distinguir a los distintos tipos de usuarios.
 
-* `RF.02`: Autenticar. Proceso de validación por parte del servidor en el que se comprueba que las credenciales del usuario sean correctas.  
+* `RF.U.02`: Autenticar. Proceso de validación por parte del servidor en el que se comprueba que las credenciales del usuario sean correctas.  
 
 ##### Mapeado U:  
 | RF#    | CDU  | Prioridad | Iteración | Definición |
