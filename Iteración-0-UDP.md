@@ -79,9 +79,9 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 |--------|-------|-----------|-----------|-------------------------------|
 | RF.O.01| CDU3  |   3        |   3        | Gestionar eventos             |           
 | RF.O.02| CDU4  |  2         |   2       | Abrir eventos                 |
-| RF.O.03| CDU5  |     4      |  4        | Solicitar generación de certificados| 
-| RF.O.04| CDU5  |     4      |    4       | Firmar digitalmente certificados |
-| RF.O.05| CDU6  |      5     |    5       | Solicitar encuesta de calidad | 
+| RF.O.03| CDU5  |     3      |  4        | Solicitar generación de certificados| 
+| RF.O.04| CDU5  |     3      |    4       | Firmar digitalmente certificados |
+| RF.O.05| CDU6  |      3     |    5       | Solicitar encuesta de calidad | 
 | RF.O.06| CDU7  |       6    |      6     | Gestionar encuesta de calidad | 
 | RF.O.07| CDU8  |     7      |     7      | Gestionar consulta           | 
 
