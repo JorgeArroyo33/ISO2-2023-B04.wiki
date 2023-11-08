@@ -53,9 +53,9 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.O.03`: Solicitar generación de certificados al servidor. Se solicitará al sistema la creación de los certificados de asistencia de los alumnos.
 
-* `RF.S.02`: Generar certificado. El sistema generará el certificado solicitado por el organizador.
+* `RF.O.04`: Se firma digitalmente. El organizador podrá firmar, para que se genere el certificado firmado.
 
-* `RF.O.04`: Firmar digitalmente certificado. Teniendo ya el certificado generado por el sistema, el organizador podrá firmarlo.
+* `RF.S.02`: Generar el certificado firmado. El sistema generará el certificado ya firmado  por el organizador.
 
 * `RF.S.03`: Enviar certificado al alumno por correo electrónico. Una vez generado el documento firmado, se le enviará al alumno vía mail.
 
