@@ -114,6 +114,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 * `RF.AE.03`: Solicitar certificado de asistencia. El asistente podrá solicitar su certificado de asistencia.
 
 * `RF.AE.04`: Confirmación de llegada del certificado. Una vez el asistente haya recibido su certificado, este deberá poder confirmar su correcta llegada.
+* `RF.AE.05`: Confirmación de asistencia (QR, Bluetooth, Número). El asistente podrá confirmar su asistencia a través de un QR generado por el servidor, conectarse a través del bluetooth o confirmando un número.
 
 * `RF.S.11`: Confirmación de la llegada correcta del certificado. El sistema confirmará de vuelta, cerrando así el proceso de solicitud del certificado de asistencia.  
 
