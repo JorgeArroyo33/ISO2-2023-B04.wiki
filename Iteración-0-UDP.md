@@ -163,8 +163,9 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 
 ##  3. Diagrama de casos de uso
-![CDUAE](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/aa9e1c45-3959-4f14-aaca-a1834dd1526a)
 ![CDUGE](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/81bf7734-9e3b-4aa7-993e-06e75bbeaac6)
+![CDUAE](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/aa9e1c45-3959-4f14-aaca-a1834dd1526a)
+
 
 ## 4. Consideraciones importantes
 
