@@ -32,6 +32,8 @@ Luego comenzamos a repartir las siguientes tareas para ponernos a trabajar en gr
  * [Configuración de las Issues y ramas](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/12) 
  * [Configuración del plan de versiones](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/11)
 
+Por último, a lo largo de esta semana y durante la reunión, nos hemos dado cuenta de la necesidad de documentar cada acción en GitHub, ya sean en las `issues`, en la `documentación` o en la `wiki`. Esto nos permitirá tener un seguimiento desde un mismo canal de comunicación, todas las decisiones tomadas y su correspondiente justificación.
+
 La reunión duro 1 hora y asistió todo el equipo 
 
 
