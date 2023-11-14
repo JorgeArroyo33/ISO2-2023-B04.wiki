@@ -7,7 +7,7 @@ En esta reunión realizamos las siguientes actividades:
 * Asignamos un horario fijo para las reuniones entre todos siendo los miércoles a las 11:30 horas 
 * Nos familiarizamos con la tecnología de GitHub y con la herramienta Visual Paradigm
 
-La reunión duro 1:30 horas y asistió todo el equipo 
+La reunión duro 1,5 horas y asistió todo el equipo 
 
 # REUNIÓN #2 (30/10/2023)
 
