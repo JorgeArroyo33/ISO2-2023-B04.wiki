@@ -1,6 +1,6 @@
 # Uso de las herramientas del proyecto  
 
-## Uso de GitHub con con Eclipse
+## Uso de GitHub con Eclipse
 
 Para usar el entorno de desarrollo Eclipse con GitHub y poder subir nuestro trabajo a este repositorio. Vamos a seguir los siguientes pasos:
 
