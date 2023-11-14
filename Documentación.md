@@ -1,5 +1,9 @@
 # Uso de las herramientas del proyecto  
 
+Con el objetivo de facilitar el intercambio de información acerca de las distintas tecnologías utilizadas en este proyecto, hemos decidido crear una apartado en la `Wiki` en el que se explicarán todos los conocimientos que vayamos aprendiendo.
+
+Con este apartado, buscamos plasmar el conocimiento de forma escrita para que el resto de integrantes del grupo tengan disponibilidad en el acceso a esta información y, además, para refrescar los conceptos rápidamente en el caso de olvidarlos o tener dudas posteriormente.
+
 ## Uso de GitHub con Eclipse
 
 Para usar el entorno de desarrollo Eclipse con GitHub y poder subir nuestro trabajo a este repositorio. Vamos a seguir los siguientes pasos:
