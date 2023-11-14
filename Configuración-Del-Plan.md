@@ -6,7 +6,7 @@ Para clasificar las distintas `Issues`, además del título y los integrantes a 
 
 - **`Documentación`**: Esta etiqueta se ha utilizado en todas aquella `Issues` en las que se realice alguna tarea relacionada con la creación de documentación acerca de las tecnologías utilizadas en el proyecto. 
 - **`Eclipse IDE`**: Esta etiqueta se ha utilizado en todas aquellas `Issues` en las que se realice alguna tarea relacionada con el entorno de desarrollo *Eclipse*.
-- **`Requisitos`**:
-- **`Casos de Uso`**:
-- **`Versioning`**:
-- **`Configuración`**:
+- **`Requisitos`**: Esta etiqueta se utiliza para indicar que la tarea a realizar está relacionada con los requisitos.
+- **`Casos de Uso`**: Esta etiqueta sirve para indicar que la tarea que se va a realizar tiene que ver con los casos de uso.
+- **`Versioning`**: Esta etiqueta se utiliza para indicar que la tarea que se va a realizar está relacionada con la documentación sobre las versiones utilizadas.
+- **`Configuración`**: Esta etiqueta se utiliza en todas aquellas tareas relacionadas con la configuración de distintos aspectos del proyecto.
