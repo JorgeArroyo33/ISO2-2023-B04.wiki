@@ -4,9 +4,9 @@ Una de las herramientas fundamentales para la gestión de nuestro proyecto será
 
 Para clasificar las distintas `Issues`, además del título y los integrantes a los que se le asigna esta, hemos decidido crear etiquetas. Las etiquetas utilizadas a lo largo del proyecto son las siguientes:
 
-- **Documentación**:
-- **Eclipse IDE**: Esta etiqueta se ha utilizado en todas aquellas `Issues` en las que se realice alguna tarea relacionada con el entorno de desarrollo *Eclipse*.
-- **Requisitos**:
-- **Casos de Uso**:
-- **Versioning**:
-- **Configuración**:
+- **`Documentación`**: Esta etiqueta se ha utilizado en todas aquella `Issues` en las que se realice alguna tarea relacionada con la creación de documentación acerca de las tecnologías utilizadas en el proyecto. 
+- **`Eclipse IDE`**: Esta etiqueta se ha utilizado en todas aquellas `Issues` en las que se realice alguna tarea relacionada con el entorno de desarrollo *Eclipse*.
+- **`Requisitos`**:
+- **`Casos de Uso`**:
+- **`Versioning`**:
+- **`Configuración`**:
