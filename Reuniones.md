@@ -37,7 +37,15 @@ Por último, a lo largo de esta semana y durante la reunión, nos hemos dado cue
 La reunión duro 1 hora y asistió todo el equipo 
 
 
-# REUNIÓN #x (xx/xx/xxxx)
+# REUNIÓN #3 (15/11/2023)
+
+En esta reunión discutimos unas dudas que teníamos de los diagramas de casos de uso, poniendo todos nuestros puntos de vista nos dimos cuenta de unos errores que hemos documentado en el issue: [Diagramas de casos de uso](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/13). Discutimos sobre las calidades de software con las que va a contar nuestro proyecto y repartimos las nuevas tareas las cuales fueron:
+
+* [Creación del calendario ](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/16)
+* [Características de calidad del software](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/15)
+* [Corrección de los casos de uso ](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/13)
+
+La reunión duro 1 hora y asistió todo el equipo 
 
 # REUNIÓN #x (xx/xx/xxxx)
 
