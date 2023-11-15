@@ -2,10 +2,10 @@ En esta sección vamos a explicar algunas características de calidad del produc
 
 ## Compatibilidad
    ### Interoperabilidad
-    En la interoperabilidad es una de la característica de calidad que puede tener una aplicación para poder funcionar en distintos dispositivos o en 
-    distintos sistemas operativos. Esto es importante si queremos que nuestra aplicación sea usada y pueda funcionar en cualquier dispositivo y sistemas 
-    operativos, ya que, tendrá una manera distinta de ser vista la aplicación por ejemplo en un teléfono móvil que en un ordenador, o tendrá distinta 
-    interfaz en un sistema operativo u otro; pero tendrá que seguir siendo igual de funcional en un sistema u en otro.
+   En la interoperabilidad es una de la característica de calidad que puede tener una aplicación para poder funcionar en distintos dispositivos o en 
+   distintos sistemas operativos. Esto es importante si queremos que nuestra aplicación sea usada y pueda funcionar en cualquier dispositivo y sistemas 
+   operativos, ya que, tendrá una manera distinta de ser vista la aplicación por ejemplo en un teléfono móvil que en un ordenador, o tendrá distinta 
+   interfaz en un sistema operativo u otro; pero tendrá que seguir siendo igual de funcional en un sistema u en otro.
 
 ## Seguridad 
    ### Autenticidad
