@@ -124,6 +124,13 @@ En la iteración 12 agregamos la funcionalidad de Consultar eventos disponibles.
 En la iteración 13 agregamos la funcionalidad de Gestionar encuesta calidad. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.13.X, en la que esas correcciones de errores de X se realizarían en la rama “it13-testing”.
 
 
+14. **Versión alpha:** v0.13.0 → v.1.0.0-alpha. La fase alfa del desarrollo debe incorporar todas las funciones del sistema, aunque es posible que presente ciertos errores y fallos. En caso de ser necesario corregir algún error durante esta etapa, se lanzarán las versiones v.1.0.0-alpha.X, donde X indica un número asociado a la corrección correspondiente de los errores.
+
+15. **Versión beta:** v.1.0.0-alpha → v.1.0.0-beta. La fase beta del desarrollo ha de incorporar todas las funciones de los sistemas y mantenerse libre de errores y fallos. No obstante, en caso de encontrar un nuevo fallo imprevisto, el versionado seguirá el mismo modelo que en las versiones anteriores.
+
+16. **Versión final:** v.1.0.0-beta → v.1.0.0
+Después de haber concluido con la versión beta, el sistema esta listo para ser entregado al cliente y es capaz de ser mantenible por el equipo de desarrollo así como es capaz de incorporar nuevas funcionalidades que el cliente desee. 
+
 
 
 
