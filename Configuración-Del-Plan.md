@@ -142,6 +142,5 @@ Para hacer el versionado de los archivos .vpp, hemos decidido continuar con la "
 * El **Major** representa la interacción en la que estamos haciendo modificaciones del archivo .vpp
 * El **Minor** tendrá dos posibles valores, los cuales serán 1 o 2, en los que cada uno representan que se están implementando un diagrama de análisis o de diseño respectivamente.
 * El **Patch** no varia, se usara para indicar cualquier error que hemos corregido en el archivo.
-
-
+* Cabe destacar que la versión 0.0.0 del archivo .vpp, corresponde con los diagramas de los diferentes casos de uso.
 
