@@ -1,4 +1,4 @@
-En esta sección vamos a explicar algunas características de calidad del producto software que hemos considerado para nuestro proyecto (REUNIÓN #4). Hemos elegido un aspecto de 3 características: De Seguridad->Autenticidad, de Compatibilidad->Interoperabilidad, de Portabilidad->Facilidad de Instalación. Algunas de estas características son importantes para el proyecto.
+En esta sección vamos a explicar algunas características de calidad del producto software que hemos considerado para nuestro proyecto (REUNIÓN #4). Hemos elegido un aspecto de 3 características: De Seguridad->Autenticidad, de Compatibilidad->Interoperabilidad y de Portabilidad->Facilidad de Instalación. Algunas de estas características son importantes para el proyecto.
 
 ## Compatibilidad
    ### Interoperabilidad
