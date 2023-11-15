@@ -137,8 +137,11 @@ La fase beta del desarrollo ha de incorporar todas las funciones de los sistemas
 Después de haber concluido con la versión beta, el sistema esta listo para ser entregado al cliente y es capaz de ser mantenible por el equipo de desarrollo así como es capaz de incorporar nuevas funcionalidades que el cliente desee. 
 
 
-
-
+# 4. Versiones de los archivos VPP
+Para hacer el versionado de los archivos .vpp, hemos decidido continuar con la "Semantic Versioning", pero de una manera un tanto diferente.
+* El **Major** representa la interacción en la que estamos haciendo modificaciones del archivo .vpp
+* El **Minor** tendrá dos posibles valores, los cuales serán 1 o 2, en los que cada uno representan que se están implementando un diagrama de análisis o de diseño respectivamente.
+* El **Patch** no varia, se usara para indicar cualquier error que hemos corregido en el archivo.
 
 
 
