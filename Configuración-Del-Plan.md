@@ -63,4 +63,25 @@ La rama `master` se concibe como la rama de producción, donde se encuentra el c
 
 # 3. Versiones
 
-Para nuestra configuración de versiones vamos a seguir la estructura común de "Major.minor.patch".Donde comenzaremos con la versión 0.0.0, cuando alcancemos una versión que es estable 
+Para nuestra configuración de versiones vamos a seguir la estructura común de "Major.minor.patch".Donde comenzaremos con la versión 0.0.0, cuando alcancemos una versión que sea estable será la versión 1.0.0. Incrementando en 1 la unidad minor en cada iteración según vayamos agregando nuevas funcionalidades que sean compatibles con la versión anterior.
+Es decir cuando finalizamos una interacción aumentamos la unidad minor y restablecemos patch a 0.
+
+
+Por lo que las versiones del sistema por iteración serán las siguientes:
+
+1. **Iteración 1:** (Inicio de sesión) v0.0.0 → v0.0.1
+
+En la iteración 1 agregamos la funcionalidad de login y autenticar. Como resultado, aumentamos el menor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.1.X, en la que esas correcciones de errores de X se realizarían en la rama “it1-testing”. 
+
+
+2. **Iteración 2:** 
+
+
+2. **Iteración 2:** 
+
+
+
+
+
+
+
