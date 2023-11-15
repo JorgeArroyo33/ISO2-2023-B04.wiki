@@ -2,8 +2,8 @@
 
 Nuestro equipo de trabajo se dividió en 3 subgrupos donde cada subgrupo realizara una tarea distinta para avanzar de manera paralela, estas tareas irán cambiando según las tareas que asignemos a cada uno, además, los miembros de estos subgrupos los iremos cambiando para así experimentar el trabajo con distintas personas en el mismo trabajo, aunque como división principal que será la mas utilizada por el equipo será:
 * Sergio Cornejo y Jorge Arroyo: Implementación y Test.
-* Alberto Córdoba y Alejandro Gijón: Diseño.
-* Antonio Gómez, Juan Córdoba y David Muñoz: Requisitos y Análisis.  
+* Alberto Córdoba, Antonio Gómez y Alejandro Gijón: Diseño.
+* Juan Córdoba y David Muñoz: Requisitos y Análisis.  
 
 Para organizar nuestro proyecto decidimos asignar lo siguiente a los diferentes roles:
 
