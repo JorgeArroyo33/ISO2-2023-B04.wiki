@@ -69,15 +69,60 @@ Es decir cuando finalizamos una interacción aumentamos la unidad minor y restab
 
 Por lo que las versiones del sistema por iteración serán las siguientes:
 
-1. **Iteración 1:** (Inicio de sesión) v0.0.0 → v0.0.1
 
-En la iteración 1 agregamos la funcionalidad de login y autenticar. Como resultado, aumentamos el menor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.1.X, en la que esas correcciones de errores de X se realizarían en la rama “it1-testing”. 
+1. **Iteración 1:** (Login y autenticar) v0.0.0 → v0.2.0
 
-
-2. **Iteración 2:** 
+En la iteración 1 agregamos la funcionalidad de login y autenticar. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.1.X, en la que esas correcciones de errores de X se realizarían en la rama “it1-testing”. 
 
 
-2. **Iteración 2:** 
+2. **Iteración 2:** (Abrir evento) v0.2.0 → v0.2.0
+
+En la iteración 2 agregamos la funcionalidad de abrir evento. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.2.X, en la que esas correcciones de errores de X se realizarían en la rama “it2-testing”. 
+
+3. **Iteración 3:** (Gestionar eventos) v0.3.0 → v0.3.0
+
+En la iteración 3 agregamos la funcionalidad de Gestionar eventos. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.3.X, en la que esas correcciones de errores de X se realizarían en la rama “it3-testing”.
+
+4. **Iteración 4:** (Asignar persona curso) v0.3.0 → v0.4.0
+
+En la iteración 4 agregamos la funcionalidad de Asignar persona curso. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.4.X, en la que esas correcciones de errores de X se realizarían en la rama “it4-testing”.
+
+5. **Iteración 5:** (Solicitar certificado asistencia) v0.4.0 → v0.5.0
+
+En la iteración 5 agregamos la funcionalidad de Solicitar certificado asistencia. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.5.X, en la que esas correcciones de errores de X se realizarían en la rama “it5-testing”.
+
+6. **Iteración 6:** (Confirmación asistencia) v0.5.0 → v0.6.0
+
+En la iteración 6 agregamos la funcionalidad de Confirmación asistencia. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.6.X, en la que esas correcciones de errores de X se realizarían en la rama “it6-testing”.
+
+7. **Iteración 7:** (Solicitar y firmar certificados) v0.6.0 → v0.7.0
+
+En la iteración 7 agregamos la funcionalidad de Solicitar y firmar certificados. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.7.X, en la que esas correcciones de errores de X se realizarían en la rama “it7-testing”.
+
+8. **Iteración 8:** (Encuesta calidad) v0.7.0 → v0.8.0
+
+En la iteración 8 agregamos la funcionalidad de Encuesta calidad. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.8.X, en la que esas correcciones de errores de X se realizarían en la rama “it8-testing”.
+
+9. **Iteración 9:** (Gestionar Consulta) v0.8.0 → v0.9.0
+
+En la iteración 9 agregamos la funcionalidad de Gestionar Consulta. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.9.X, en la que esas correcciones de errores de X se realizarían en la rama “it9-testing”.
+
+10. **Iteración 10:** (informes) v0.9.0 → v0.10.0
+
+En la iteración 10 agregamos la funcionalidad de informes. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.10.X, en la que esas correcciones de errores de X se realizarían en la rama “it10-testing”.
+
+11. **Iteración 11:** (Gestionar calendario eventos) v0.10.0 → v0.11.0
+
+En la iteración 11 agregamos la funcionalidad de Gestionar calendario eventos. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.11.X, en la que esas correcciones de errores de X se realizarían en la rama “it11-testing”.
+
+12. **Iteración 12:** (Consultar eventos disponibles) v0.11.0 → v0.12.0
+
+En la iteración 12 agregamos la funcionalidad de Consultar eventos disponibles. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.12.X, en la que esas correcciones de errores de X se realizarían en la rama “it12-testing”.
+
+13. **Iteración 13:** (Gestionar encuesta calidad) v0.12.0 → v0.13.0
+
+En la iteración 13 agregamos la funcionalidad de Gestionar encuesta calidad. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.13.X, en la que esas correcciones de errores de X se realizarían en la rama “it13-testing”.
+
 
 
 
