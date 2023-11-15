@@ -59,3 +59,8 @@ Para la creación de esta rama, se utilizarán los pasos comentados anteriorment
 ## Rama *master*
 
 La rama `master` se concibe como la rama de producción, donde se encuentra el código que está listo para ser desplegado en un entorno de producción. En esta rama se encontrarán las versiones de nuestro producto que se pueden subir a producción.
+
+
+# 3. Versiones
+
+Para nuestra configuración de versiones vamos a seguir la estructura común de "Major.minor.patch".Donde comenzaremos con la versión 0.0.0, cuando alcancemos una versión que es estable 
