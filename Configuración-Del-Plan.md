@@ -22,7 +22,7 @@ Además, periódicamente, cada miembro del proyecto intenta revisar los problema
 
 # 2. Definición de ramas
 
-En este apartado, se describirá la estructura de ramas propuesta para nuestro proyecto basada en el desarrollo iterativo e incremental propio del Proceso Unificado de Desarrollo (PUD). Se utilizarán cuatro tipo de ramas: `main`, ramas de iteración, `documentacion` y `master`.
+En este apartado, se describirá la estructura de ramas propuesta para nuestro proyecto basada en el desarrollo iterativo e incremental propio del Proceso Unificado de Desarrollo (PUD). Se utilizarán cuatro tipo de ramas: `main`, ramas de iteración, ramas de testing, `documentacion` y `master`.
 
 ## Rama *main*
 
@@ -49,6 +49,11 @@ git branch nombre-nueva-rama <hash-del-commit>
 ```bash
 git checkout nombre-nueva-rama
 ```
+## Ramas de testing
+
+Cada rama de iteración tendrá asociada una rama de *testing*. El objetivo de estas ramas, será corregir los posibles bugs que vayan surgiendo durante la fase de implementación de cada una de las iteraciones.
+
+En estas ramas se realizarán las pruebas unitarias correspondientes, que nos servirán para comprobar el funcionamiento de aquellos fragmentos de código generados en cada una de las iteraciones.
 
 ## Rama *documentacion*
 
