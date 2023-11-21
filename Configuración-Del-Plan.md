@@ -75,16 +75,16 @@ Es decir cuando finalizamos una interacción aumentamos la unidad minor y restab
 Por lo que las versiones del sistema por iteración serán las siguientes:
 
 
-1. **Iteración 1:** (Login y autenticar) v0.0.0 → v0.2.0
+1. **Iteración 1:** (Login y autenticar) v0.0.0 → v0.1.0
 
 En la iteración 1 agregamos la funcionalidad de login y autenticar. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.1.X, en la que esas correcciones de errores de X se realizarían en la rama “it1-testing”. 
 
 
-2. **Iteración 2:** (Abrir evento) v0.2.0 → v0.2.0
+2. **Iteración 2:** (Abrir evento) v0.1.0 → v0.2.0
 
 En la iteración 2 agregamos la funcionalidad de abrir evento. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.2.X, en la que esas correcciones de errores de X se realizarían en la rama “it2-testing”. 
 
-3. **Iteración 3:** (Gestionar eventos) v0.3.0 → v0.3.0
+3. **Iteración 3:** (Gestionar eventos) v0.2.0 → v0.3.0
 
 En la iteración 3 agregamos la funcionalidad de Gestionar eventos. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.3.X, en la que esas correcciones de errores de X se realizarían en la rama “it3-testing”.
 
