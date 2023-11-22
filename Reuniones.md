@@ -47,7 +47,7 @@ En esta reunión discutimos unas dudas que teníamos de los diagramas de casos d
 
 La reunión duro 1 hora y asistió todo el equipo 
 
-# REUNIÓN #4 (22/11/2023)
+# REUNIÓN #5 (22/11/2023)
 
 En esta reunión pusimos en común los conceptos que obtuvimos de la retroalimentación en la sesión de laboratorio con el profesor la cual nos ayudo a enfocar de otra forma algunas cosas donde reabrimos los correspondientes issues para cambiar el enfoque en ellos:
 
