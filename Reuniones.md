@@ -47,7 +47,15 @@ En esta reunión discutimos unas dudas que teníamos de los diagramas de casos d
 
 La reunión duro 1 hora y asistió todo el equipo 
 
-# REUNIÓN #x (xx/xx/xxxx)
+# REUNIÓN #4 (22/11/2023)
+
+En esta reunión pusimos en común los conceptos que obtuvimos de la retroalimentación en la sesión de laboratorio con el profesor la cual nos ayudo a enfocar de otra forma algunas cosas donde reabrimos los correspondientes issues para cambiar el enfoque en ellos:
+
+* [Planificación](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/16)
+* [Configuración de las ramas](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/12)
+* [Configuración de las versiones](https://github.com/JorgeArroyo33/ISO2-2023-B04/issues/11)
+
+Tras discutir como plantear las anteriores issues que fueron reabiertas nos pusimos a modificarlas. La reunión duro 1,5 horas y asistimos todos los integrantes 
 
 # REUNIÓN #x (xx/xx/xxxx)
 
