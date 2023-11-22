@@ -22,33 +22,19 @@ Además, periódicamente, cada miembro del proyecto intenta revisar los problema
 
 # 2. Definición de ramas
 
-En este apartado, se describirá la estructura de ramas propuesta para nuestro proyecto basada en el desarrollo iterativo e incremental propio del Proceso Unificado de Desarrollo (PUD). Se utilizarán cuatro tipo de ramas: `main`, ramas de iteración, ramas de testing, `documentacion` y `master`.
+En este apartado, se describirá la estructura de ramas propuesta para nuestro proyecto basada en el desarrollo iterativo e incremental propio del Proceso Unificado de Desarrollo (PUD). Se utilizarán cuatro tipo de ramas: `main`, ramas de componente o grupo funcional, ramas de testing, `documentacion` y `master`.
 
 ## Rama *main*
 
 La rama `main` será la rama principal y base del proyecto. En ella, se encontrará el código correspondiente a cada iteración del desarrollo a medida de que se vayan completando. Cada iteración se integrará en esta rama con el fin de que al final del proyecto, esta rama almacene todo el código generado.
-Si hacemos una analogía con *Git Flow*, sería la rama *develop*.
 
-## Ramas de iteración
 
-Para cada iteración, se creará una nueva rama a partir de la rama `main`. 
+## Ramas de componente o grupo funcional 
 
-Además, para documentar mejor el trabajo realizado por cada iteración, el código de estas iteraciones no será acumulativo, es decir, por ejemplo, la iteración 2 no contendrá el código realizado en la iteración 1, sino que cada rama tendrá el código generado en dicha iteración. Debido a esto, como las ramas de iteración se crearán a partir de la rama `main`, para evitar estar borrando el código de iteraciones anteriores, la creación de ramas se realizará de la siguiente forma:
+Para cada componente, se creará una nueva rama a partir de la rama `main`. 
 
-1. Obtención del commit base de la rama `main`: Situados en la rama `main` ejecutamos el siguiente comando.
-``` bash
-git log
-```
+Además, para documentar mejor el trabajo realizado por cada iteración (refiriéndonos por iteración a grupo funcional o caso de uso que vayamos a desarrollar en esa interacción). Una vez acabado los distintos sistemas o casos de usos que podría tener cada grupo funcional haremos un merge de esos casos de usos con la rama del grupo funcional de la cual hemos partido, lo haremos mediante un pull request para comprobar los cambios y una vez aceptado tendremos todo el código en nuestra rama main la cual usaremos para la siguiente interacción   
 
-2. Creación de la nueva rama: Copiamos el hash del commit base anteriormente obtenido y utizamos el siguiente comando.
-``` bash
-git branch nombre-nueva-rama <hash-del-commit>
-``` 
-
-3. Cambio a la nueva rama: Nos cambiamos a la nueva rama y la publicamos.
-```bash
-git checkout nombre-nueva-rama
-```
 ## Ramas de testing
 
 Cada rama de iteración tendrá asociada una rama de *testing*. El objetivo de estas ramas, será corregir los posibles bugs que vayan surgiendo durante la fase de implementación de cada una de las iteraciones.
@@ -75,58 +61,58 @@ Es decir cuando finalizamos una interacción aumentamos la unidad minor y restab
 Por lo que las versiones del sistema por iteración serán las siguientes:
 
 
-1. **Iteración 1:** (Login y autenticar) v0.0.0 → v0.1.0
+1. **Iteración 1:** (Iniciar sesión GF1) v0.0.0 → v0.1.0
 
-En la iteración 1 agregamos la funcionalidad de login y autenticar. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.1.X, en la que esas correcciones de errores de X se realizarían en la rama “it1-testing”. 
+En la iteración 1 agregamos la funcionalidad de login `CD1` y autenticar `CD2` ambos componentes pertenecientes al **GF1**. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.1.X, en la que esas correcciones de errores de X se realizarían en la rama “it1-testing”. 
 
 
 2. **Iteración 2:** (Abrir evento) v0.1.0 → v0.2.0
 
-En la iteración 2 agregamos la funcionalidad de abrir evento. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.2.X, en la que esas correcciones de errores de X se realizarían en la rama “it2-testing”. 
+En la iteración 2 agregamos la funcionalidad de abrir evento `CD4`. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.2.X, en la que esas correcciones de errores de X se realizarían en la rama “it2-testing”. 
 
 3. **Iteración 3:** (Gestionar eventos) v0.2.0 → v0.3.0
 
-En la iteración 3 agregamos la funcionalidad de Gestionar eventos. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.3.X, en la que esas correcciones de errores de X se realizarían en la rama “it3-testing”.
+En la iteración 3 agregamos la funcionalidad de Gestionar eventos `CD3`. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.3.X, en la que esas correcciones de errores de X se realizarían en la rama “it3-testing”.
 
-4. **Iteración 4:** (Asignar persona curso) v0.3.0 → v0.4.0
+4. **Iteración 4:** (Asignación persona a curso GF6) v0.3.0 → v0.4.0
 
-En la iteración 4 agregamos la funcionalidad de Asignar persona curso. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.4.X, en la que esas correcciones de errores de X se realizarían en la rama “it4-testing”.
+En la iteración 4 agregamos la funcionalidad de Asignar persona curso (parte del cliente) `CD9` y Asignar persona curso (parte del servidor) `CD20` ambos pertenecientes al **GF6**. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.4.X, en la que esas correcciones de errores de X se realizarían en la rama “it4-testing”.
 
-5. **Iteración 5:** (Solicitar certificado asistencia) v0.4.0 → v0.5.0
+5. **Iteración 5:** (Certificados de asistencia GF9) v0.4.0 → v0.5.0
 
-En la iteración 5 agregamos la funcionalidad de Solicitar certificado asistencia. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.5.X, en la que esas correcciones de errores de X se realizarían en la rama “it5-testing”.
+En la iteración 5 agregamos la funcionalidad de Solicitar certificado de asistencia `CD13` y Enviar certificado al alumno `CD16` ambos pertenecientes al **GF9**. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.5.X, en la que esas correcciones de errores de X se realizarían en la rama “it5-testing”.
 
-6. **Iteración 6:** (Confirmación asistencia) v0.5.0 → v0.6.0
+6. **Iteración 6:** (Confirmación asistencia GF10) v0.5.0 → v0.6.0
 
-En la iteración 6 agregamos la funcionalidad de Confirmación asistencia. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.6.X, en la que esas correcciones de errores de X se realizarían en la rama “it6-testing”.
+En la iteración 6 agregamos la funcionalidad Confirmación de asistencia (QR, num, bluetooth) `CD14` , Generar código QR `CD23` y Registrar asistencia de usuarios `CD24` ambos pertenecientes al **GF10**. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.6.X, en la que esas correcciones de errores de X se realizarían en la rama “it6-testing”.
 
-7. **Iteración 7:** (Solicitar y firmar certificados) v0.6.0 → v0.7.0
+7. **Iteración 7:** (Generación de certificados  GF2) v0.6.0 → v0.7.0
 
-En la iteración 7 agregamos la funcionalidad de Solicitar y firmar certificados. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.7.X, en la que esas correcciones de errores de X se realizarían en la rama “it7-testing”.
+En la iteración 7 agregamos la funcionalidad de Solicitar certificado de asistencia `CD5` y Generar certificado firmado `CD15` ambos pertenecientes al **GF2**. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.7.X, en la que esas correcciones de errores de X se realizarían en la rama “it7-testing”.
 
-8. **Iteración 8:** (Encuesta calidad) v0.7.0 → v0.8.0
+8. **Iteración 8:** (Generar encuesta de calidad GF3) v0.7.0 → v0.8.0
 
-En la iteración 8 agregamos la funcionalidad de Encuesta calidad. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.8.X, en la que esas correcciones de errores de X se realizarían en la rama “it8-testing”.
+En la iteración 8 agregamos la funcionalidad de Solicitar encuesta de calidad `CD6` y Generar encuesta `CD17` ambos pertenecientes al **GF3**. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.8.X, en la que esas correcciones de errores de X se realizarían en la rama “it8-testing”.
 
-9. **Iteración 9:** (Gestionar Consulta) v0.8.0 → v0.9.0
+9. **Iteración 9:** (Consultas GF5) v0.8.0 → v0.9.0
 
-En la iteración 9 agregamos la funcionalidad de Gestionar Consulta. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.9.X, en la que esas correcciones de errores de X se realizarían en la rama “it9-testing”.
+En la iteración 9 agregamos la funcionalidad de Solicitar encuesta de calidad `CD8` y Generar encuesta `CD19` ambos pertenecientes al **GF5**. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.9.X, en la que esas correcciones de errores de X se realizarían en la rama “it9-testing”.
 
-10. **Iteración 10:** (informes) v0.9.0 → v0.10.0
+10. **Iteración 10:** (Petición de informes GF7) v0.9.0 → v0.10.0
 
-En la iteración 10 agregamos la funcionalidad de informes. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.10.X, en la que esas correcciones de errores de X se realizarían en la rama “it10-testing”.
+En la iteración 10 agregamos la funcionalidad de Solicitar informes `CD10` y Generar informes `CD21` ambos pertenecientes al **GF7**. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.10.X, en la que esas correcciones de errores de X se realizarían en la rama “it10-testing”.
 
-11. **Iteración 11:** (Gestionar calendario eventos) v0.10.0 → v0.11.0
+11. **Iteración 11:** (Calendario eventos GF8) v0.10.0 → v0.11.0
 
-En la iteración 11 agregamos la funcionalidad de Gestionar calendario eventos. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.11.X, en la que esas correcciones de errores de X se realizarían en la rama “it11-testing”.
+En la iteración 11 agregamos la funcionalidad de Gestionar calendarios eventos `CD11` y Actualizar  `CD22` ambos pertenecientes al **GF8**. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.11.X, en la que esas correcciones de errores de X se realizarían en la rama “it11-testing”.
 
 12. **Iteración 12:** (Consultar eventos disponibles) v0.11.0 → v0.12.0
 
-En la iteración 12 agregamos la funcionalidad de Consultar eventos disponibles. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.12.X, en la que esas correcciones de errores de X se realizarían en la rama “it12-testing”.
+En la iteración 12 agregamos la funcionalidad de Consultar eventos disponibles `CD12`. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.12.X, en la que esas correcciones de errores de X se realizarían en la rama “it12-testing”.
 
-13. **Iteración 13:** (Gestionar encuesta calidad) v0.12.0 → v0.13.0
+13. **Iteración 13:** (Gestionar encuesta calidad GF14) v0.12.0 → v0.13.0
 
-En la iteración 13 agregamos la funcionalidad de Gestionar encuesta calidad. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.13.X, en la que esas correcciones de errores de X se realizarían en la rama “it13-testing”.
+En la iteración 13 agregamos la funcionalidad de Gestionar encuesta de calidad `CD7` y Gestionar encuesta  `CD18` ambos pertenecientes al **GF14**. Como resultado, aumentamos el minor en 1 unidad. Teniendo en cuenta que podemos tener errores en la implementación, esto podría llevar a la versión del sistema v.0.13.X, en la que esas correcciones de errores de X se realizarían en la rama “it13-testing”.
 
 
 14. **Versión alpha:** v0.13.0 → v.1.0.0-alpha
