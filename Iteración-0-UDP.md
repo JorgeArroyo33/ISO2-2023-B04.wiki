@@ -193,7 +193,16 @@ Para la estimación de tiempo nos hemos basado en experiencias de proyectos ante
 | It12       |       | RF.AE.02       | CD12       | Consultar eventos disponibles          |     2      |    2     |   4    |       4        |    2    |
 | It13       |GF4    | RF.O.06 RF.S06     | CD7 CD18 | Gestionar encuesta calidad           |     4      |    4     |   4    |       8        |    2    |
 
-      
+
+Los repartos de tareas a partir de los recursos disponibles es el siguiente:
+
+<br/>
+<img width="783" alt="285336656-95b8c823-4781-460c-bf76-385f48b8ba6d" src="https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/5e762131-ca2a-42d4-babf-72c8e009fd30">
+
+El calendario es el siguiente:
+
+<br/>
+<img width="934" alt="285336659-ad48e762-bf66-475d-befe-4da2e65a49e6" src="https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/fd990b15-43ac-4fc3-a9bd-5a060183ebe6">
 
 
 
