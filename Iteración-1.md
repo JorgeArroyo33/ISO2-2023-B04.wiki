@@ -21,3 +21,5 @@ Hemos realizado un diagrama de clases de análisis de manera estática:
 Hecho por Alberto Córdoba, Alejandro Gijón y Antonio Gómez (27 de Noviembre)
 
 Para la parte de diseño hemos realizado la parte estática de un modelo de diseño con las capas de presentación, dominio y persistencia.
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/5711ef20-1f8b-4d81-97dc-77d1f8a3d5a9)
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/ee31e9da-97a2-474b-aabe-a288c43f57da)
