@@ -5,6 +5,7 @@ Hecho por Juan Córdoba y David Muñoz (27 de Noviembre)
 
 En esta fase de requisitos tenemos un sistema en el cual el usuario se registra o hace un login y otro en el que el sistema verifica sus credenciales. 
 Como este grupo funcional es común para todos los usuarios entonces los 3 tipos de usuarios podrán **Iniciar Sesión**. 
+
 Existen 3 tipos de usuario al iniciar sesión:  
 * Organizadores de evento
 * Asistentes de eventos
