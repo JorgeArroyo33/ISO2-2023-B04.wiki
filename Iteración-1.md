@@ -16,3 +16,8 @@ Hecho por Juan Córdoba y David Muñoz (27 de Noviembre)
 
 Hemos realizado un diagrama de clases de análisis de manera estática:
 ![AnalisisDiagrama](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/422fbcd9-d042-4065-8bb0-5d4134c21f9b)
+
+# 3.DISEÑO
+Hecho por Alberto Córdoba, Alejandro Gijón y Antonio Gómez (27 de Noviembre)
+
+Para la parte de diseño hemos realizado la parte estática de un modelo de diseño con las capas de presentación, dominio y persistencia.
