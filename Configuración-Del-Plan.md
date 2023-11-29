@@ -26,20 +26,27 @@ En este apartado, se describirá la estructura de ramas propuesta para nuestro p
 
 ## Rama *main*
 
-La rama `main` será la rama principal y base del proyecto. En ella, se encontrará el código correspondiente a cada iteración del desarrollo a medida de que se vayan completando. Cada iteración se integrará en esta rama con el fin de que al final del proyecto, esta rama almacene todo el código generado.
+La rama `main` será la rama principal y base del proyecto. En ella, se encontrará el código correspondiente a cada módulo del desarrollo a medida de que se vayan completando. Cada iteración se integrará en esta rama con el fin de que al final del proyecto, esta rama almacene todo el código generado.
 
 
-## Ramas de componente o grupo funcional 
+## Ramas de servidor
+En esta rama vamos a subir todo el código que tenga relacion con el sistema del servidor, el cual trabaja por asi decirlo de forma independientes con los otros tres sistemas que tenemos presentes en el proyecto.
 
-Para cada componente, se creará una nueva rama a partir de la rama `main`. 
+## Rama de usuarios
 
-Además, para documentar mejor el trabajo realizado por cada iteración (refiriéndonos por iteración a grupo funcional o caso de uso que vayamos a desarrollar en esa interacción). Una vez acabado los distintos sistemas o casos de usos que podría tener cada grupo funcional haremos un merge de esos casos de usos con la rama del grupo funcional de la cual hemos partido, lo haremos mediante un pull request para comprobar los cambios y una vez aceptado tendremos todo el código en nuestra rama main la cual usaremos para la siguiente interacción   
+Esta en la rama de la cual van a salir las tres ramas siguientes, ya que al tener varios tipos de usuario, simplificamos bastante el trabajo si tenemos una rama general de los tres usuarios y vamos abriendo subramas para cada uno de ellos, para asi poder diferenciar elementos comunes e independientes de cada uno de ellos.
 
-## Ramas de testing
+## Rama de gestor de eventos
 
-Cada rama de iteración tendrá asociada una rama de *testing*. El objetivo de estas ramas, será corregir los posibles bugs que vayan surgiendo durante la fase de implementación de cada una de las iteraciones.
+Rama que se correspondes con el usuario que gestiona los eventos, en esta rama encontraremos el código correspondiente con las funcionalidades que tiene este tipo de usuario
 
-En estas ramas se realizarán las pruebas unitarias correspondientes, que nos servirán para comprobar el funcionamiento de aquellos fragmentos de código generados en cada una de las iteraciones.
+## Rama de organizador de eventos
+
+Esta es otra de las subramas de la rama *usuarios*, en la cual vamos a encontrar funcionalidades que son propias de este tipo de usuario pero que ninguno de los otros dos tipos posee.
+
+## Rama de asiste a eventos
+
+En esta ultima subrama, vamos a introducir los módulos correspondientes con el usuario que tiene el rol de asistente a eventos, que son módulos independientes de los que encontraremos en las ramas anteriores.
 
 ## Rama *documentacion*
 
