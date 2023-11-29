@@ -57,7 +57,14 @@ En esta reunión pusimos en común los conceptos que obtuvimos de la retroalimen
 
 Tras discutir como plantear las anteriores issues que fueron reabiertas nos pusimos a modificarlas. La reunión duro 1,5 horas y asistimos todos los integrantes 
 
-# REUNIÓN #x (xx/xx/xxxx)
+# REUNIÓN #6 (29/11/2023)
+
+Tras el surgimiento de unas dudas tuvimos que preguntarle a nuestro profesor el cual nos hizo enfocar la configuración del proyecto de otra manera.
+
+Hemos actualizado [Definición de ramas](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Configuraci%C3%B3n-Del-Plan#2-definici%C3%B3n-de-ramas) lo cual nos hace enfocar tanto el análisis y el diseño de otra manera acorde a los sistemas que representan cada rama, como resultado la implementación también tendría una vista diferente a la anterior. 
+
+La reunión duro 1 hora y asistió todo el equipo             
+
 
 # REUNIÓN #x (xx/xx/xxxx)
 
