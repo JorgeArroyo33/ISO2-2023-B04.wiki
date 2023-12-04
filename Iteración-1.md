@@ -13,9 +13,17 @@ Existen 3 tipos de usuario al iniciar sesión:
 
 
 Cuyos escenarios son:
+![Escenario Principal](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/c65dddd0-2138-4b65-905b-e4790613e7ca)
+![Escenario Alternativo](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/e25cdd5c-d638-4ff6-8c13-4855b5abed8e)
+
+
 
 Luego por parte del Servidor:
 * Autentica
+![Escenario Principal](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/67baa444-55cc-4272-a93f-9d285a5b42c5)
+![Escenario Alternativo](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/155295b9-072b-4e0b-9d5c-71a64680c73d)
+
+
 
 # 2. ANÁLISIS  
 Hecho por Juan Córdoba y David Muñoz (27 de Noviembre)  
