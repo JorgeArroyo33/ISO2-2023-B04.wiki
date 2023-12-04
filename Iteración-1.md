@@ -1,4 +1,4 @@
-La iteración 1 corresponde al **GF1** que son los **CDU1** y **CDU2** y cumple los requisitos funcionales `RF.U.01`, `RF.S.01`. El usuario hace login con sus credenciales, el sistema las comprueba autenticándolo y si son correctas se inicializa el entorno de la aplicación.  
+La iteración 1 corresponde al **GF1** que son los **CDU1** y **CDU2** (login y autenticar respectivamente) y cumple los requisitos funcionales `RF.U.01`, `RF.S.01`. El usuario hace login con sus credenciales, el sistema las comprueba autenticándolo y si son correctas se inicializa el entorno de la aplicación.  
 
 # 1. REQUISITOS
 Hecho por Juan Córdoba y David Muñoz (27 de Noviembre)  
