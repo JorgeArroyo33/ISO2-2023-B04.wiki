@@ -31,3 +31,14 @@ Hecho por Juan Córdoba y David Muñoz (4 de Diciembre)
 Hemos realizado un diagrama de clases de análisis de manera estática:
 ![Diagrama de análisis](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/6a5a6b82-598e-4f8d-b60f-c4c7ef117fdd)
 
+# 3. DISEÑO
+Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba (4 de Diciembre)
+
+Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas implicados de la funcionalidad de **Iniciar Sesión**.
+
+En este caso, la funcionalidad del lado del cliente, afecta a todos los tipos de usuario que existen, es decir, a `Organizador de eventos`, `Gestor de eventos` y `Asistente de eventos`, por lo que hemos decidido incorporar esta funcionalidad en el sistema de `Usuario`, que será común a todos.
+
+El diagrama realizado es el siguiente: 
+</br>
+
+![Inicio_Sesión](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/206bd0d6-ff8f-404a-9286-2300906afc8b)
