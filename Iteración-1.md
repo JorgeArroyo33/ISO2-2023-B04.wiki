@@ -10,6 +10,10 @@ Existen 3 tipos de usuario al iniciar sesión:
 * Organizadores de evento
 * Asistentes de eventos
 * Gestores de evento
+Cuyos escenarios son:
+![ReqLog](blob:https://web.whatsapp.com/6e2d9b5d-ec37-4f99-920a-7b43c5bf9519)
+Luego por parte del Servidor:
+* Autentica
 
 # 2. ANÁLISIS  
 Hecho por Juan Córdoba y David Muñoz (27 de Noviembre)  
