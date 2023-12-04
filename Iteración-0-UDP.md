@@ -202,8 +202,9 @@ Los repartos de tareas a partir de los recursos disponibles es el siguiente:
 El calendario es el siguiente:
 
 <br/>
-<img width="934" alt="285336659-ad48e762-bf66-475d-befe-4da2e65a49e6" src="https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/fd990b15-43ac-4fc3-a9bd-5a060183ebe6">
 
+
+<img width="932" alt="285336659-ad48e762-bf66-475d-befe-4da2e65a49e6" src="https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/3362489e-ff12-4f24-aace-e677a712c9b2">
 
 
 
