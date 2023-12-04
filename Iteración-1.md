@@ -1,7 +1,7 @@
 La iteración 1 corresponde al **GF1** que son los **CDU1** y **CDU2** (login y autenticar respectivamente) y cumple los requisitos funcionales `RF.U.01`, `RF.S.01`. El usuario hace login con sus credenciales, el sistema las comprueba autenticándolo y si son correctas se inicializa el entorno de la aplicación.  
 
 # 1. REQUISITOS
-Hecho por Juan Córdoba y David Muñoz (27 de Noviembre)  
+Hecho por Juan Córdoba y David Muñoz (4 de Diciembre)  
 
 En esta fase de requisitos tenemos un sistema en el cual el usuario se registra o hace un login y otro en el que el sistema verifica sus credenciales. 
 Como este grupo funcional es común para todos los usuarios entonces los 3 tipos de usuarios podrán **Iniciar Sesión**. 
@@ -26,4 +26,8 @@ Luego por parte del Servidor:
 
 
 # 2. ANÁLISIS  
-Hecho por Juan Córdoba y David Muñoz (27 de Noviembre)  
+Hecho por Juan Córdoba y David Muñoz (4 de Diciembre)  
+
+Hemos realizado un diagrama de clases de análisis de manera estática:
+![Diagrama de análisis](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/6a5a6b82-598e-4f8d-b60f-c4c7ef117fdd)
+
