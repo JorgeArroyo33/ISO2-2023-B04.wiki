@@ -38,11 +38,18 @@ Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas imp
 
 En este caso, la funcionalidad del lado del cliente, afecta a todos los tipos de usuario que existen, es decir, a `Organizador de eventos`, `Gestor de eventos` y `Asistente de eventos`, por lo que hemos decidido incorporar esta funcionalidad en el sistema de `Usuario`, que será común a todos.
 
-El diagrama realizado es el siguiente: 
+El diagrama realizado es el siguiente para todos los usuarios (Organizador, Gestor y Asistente): 
 </br>
 
-![Inicio_Sesión](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/206bd0d6-ff8f-404a-9286-2300906afc8b)
+![Inicio_Sesion_User](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/16e09d09-bc03-47c9-b680-ec30362dbb2d)
+
+El diagrama realizado del sistema del servidor es el siguiente:
+
+
+![Inicio_Sesion_Server](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/d62961cc-7c6a-4845-9c9b-013c184dad70)
 
 ### Factores a tener en cuenta
 
 Se ha tomado la decisión de utilizar la persistencia de esta funcionalidad tanto en el lado del servidor como en la del cliente. Las razones de la persistencia en el lado del servidor son obvias. Sin embargo, hemos decidido extenderla en el cliente también, ya que, un aspecto que podría mejorar la experiencia de usuario al utilizar nuestra aplicación, sería recomendar las credenciales anteriormente introducidas con el fin de ahorrar tiempo, por lo que la persistencia en este caso tendría sentido.
+
+Además, se ha utilizado una interfaz (no gráfica) en la capa de presentación del servidor para que pueda servir de conexión entre sistemas.
