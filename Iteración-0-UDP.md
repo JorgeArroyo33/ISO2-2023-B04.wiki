@@ -51,6 +51,8 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.O.02`: Abrir evento. Permite a los organizadores abrir un evento (se les dará la posibilidad de hacerlo presencial u online). En caso de ser un evento presencial, se dará la opción de geolocalizarlo y se permitirá abrir una conexión Bluetooth para realizar el registro. Por el contrario, si es online, se generará un código QR que se comunicará a los alumnos.
 
+* `RF.S.14`: Abrir evento. El servidor abrirá el evento como respuesta a la petición del organizador.
+
 * `RF.O.03`: Solicitar generación de certificados al servidor. Se solicitará al sistema la creación de los certificados de asistencia de los alumnos.
 
 * `RF.O.04`: Se firma digitalmente. El organizador podrá firmar, para que se genere el certificado firmado.
@@ -129,6 +131,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | RF.AE.05| CDU14 |      4     |      6     | Confirmación de asistencia (QR, num, bluetooth) |  
 
 
+
 #### Mapeado de los requisitos funcionales del sistema (enlaces a los diferentes actores):
 
 | RF#     | CDU   | Prioridad | Iteración | Definición                                    |
@@ -146,6 +149,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | RF.S.11 | CDU16 |     4      |     5      | [Confirmación de llegada correcta (ACK) ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-asistentes-de-evento-y-los-de-sistema-que-sean-necesarios)      |
 | RF.S.12 | CDU23 |     4    |      6     | Generar código QR                             |
 | RF.S.13 | CDU24 |     4     |      6     | Registrar asistencia de usuarios             |
+| RF.S.14 | CDU25  | 2 | 2 | Abrir evento |
 
 #### Mapeado de los casos de uso (CDU) en grupos funcionales (GF):  
 
@@ -161,6 +165,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | GF8  | CDU11, CDU22      | Calendario eventos                |
 | GF9  | CDU13, CDU16      | Certificados de asistencia        |
 | GF10 | CDU23, CDU14, CDU24 | Registro de asistencia           |
+| GF11 | CDU4, CDU25 | Abrir evento |
 
 
 ##  3. Diagrama de casos de uso
@@ -180,7 +185,7 @@ Para la estimación de tiempo nos hemos basado en experiencias de proyectos ante
 | Iteración  | GF    | Rf             | CDU             |  Definición                       | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |------------|-------|------------------|---------------|-----------------------------------|------------|----------|--------|----------------|---------|
 | It1        |GF1    | RF.U.01  RF.S.01 | CD1 CD2       | Login y autenticar                |     3      |    5     |   6    |         14      |    5    |
-| It2        |       | RF.O.02        | CD4             | Abrir evento                      |     2      |    4     |   5    |       11        |    4    |
+| It2        |GF11       | RF.O.02 RF.S.14        | CD4 CD25             | Abrir evento                      |     2      |    4     |   5    |       11        |    4    |
 | It3        |       | RF.O.01        | CD3        | Gestionar eventos                      |     4      |    5     |   7    |       16        |    6    |
 | It4        |GF6    | RF.GE.01 RF.S08 | CD9 CD20       | Asignar persona curso             |     3      |    4     |   5    |       10        |    4    |
 | It5        |GF9    | RF.AE.03,RF.AE.04 RF.S04 RF.S.11| CD13 CD16 | Solicitar certificado asistencia (ACK)|  3  |    5  |   6    |       13   |    5    |
