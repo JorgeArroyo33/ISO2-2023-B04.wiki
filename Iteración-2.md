@@ -1,4 +1,4 @@
-La iteración 2 corresponde al caso de uso CDU4 cumple los requisitos funcionales `RF.O.02`, `RF.S.12`. El usuario hace login con sus credenciales, el sistema las comprueba autenticándolo y si son correctas se inicializa el entorno de la aplicación.  
+La iteración 2 corresponde al GF11 (casos de uso CDU4 y CD25) que cumple los requisitos funcionales `RF.O.02`, `RF.S.12`. El usuario hace login con sus credenciales, el sistema las comprueba autenticándolo y si son correctas se inicializa el entorno de la aplicación.  
 
 # 1. REQUISITOS
 
