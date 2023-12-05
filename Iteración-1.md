@@ -42,3 +42,7 @@ El diagrama realizado es el siguiente:
 </br>
 
 ![Inicio_Sesión](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/206bd0d6-ff8f-404a-9286-2300906afc8b)
+
+### Factores a tener en cuenta
+
+Se ha tomado la decisión de utilizar la persistencia de esta funcionalidad tanto en el lado del servidor como en la del cliente. Las razones de la persistencia en el lado del servidor son obvias. Sin embargo, hemos decidido extenderla en el cliente también, ya que, un aspecto que podría mejorar la experiencia de usuario al utilizar nuestra aplicación, sería recomendar las credenciales anteriormente introducidas con el fin de ahorrar tiempo, por lo que la persistencia en este caso tendría sentido.
