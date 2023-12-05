@@ -1,8 +1,31 @@
 La iteración 2 corresponde al GF11 (casos de uso CDU4 y CD25) que cumple los requisitos funcionales `RF.O.02`, `RF.S.12`. El usuario hace login con sus credenciales, el sistema las comprueba autenticándolo y si son correctas se inicializa el entorno de la aplicación.  
 
 # 1. REQUISITOS
+Hecho por Juan Córdoba y David Muñoz (5 de Diciembre)  
 
-# 2. ANÁLISIS  
+El organizador de eventos puede abrir el evento de manera:
+* **Presencial**  
+Se dará la opción de geolocalizarlo.  
+Se permitirá abrir una conexión Bluetooth para realizar el registro.  
+* **Online**  
+Se generará un QR y se comunicará a los alumnos.  
+
+Los escenarios posibles son:  
+
+![Escenario Principal](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/1107ec63-77b0-48de-a8af-970da3677bf4)
+![Escenario Alternativo](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/a822660f-4c9c-407e-8a47-35d260d14fce)
+
+
+
+# 2. ANÁLISIS
+Hecho por Juan Córdoba y David Muñoz (5 de Diciembre)  
+ 
+Hemos realizado un diagrama de clases de análisis de manera estática:
+
+![CDA](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/2a4d6dfb-2c43-4313-9fa4-82b8699d3ec2)  
+
+Se necesita un diagrama de análisis para el organizador de eventos y otro para el servidor.
+
 
 # 3. DISEÑO
 Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba (5 de Diciembre)
