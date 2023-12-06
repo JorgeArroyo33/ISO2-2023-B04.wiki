@@ -49,6 +49,8 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.O.01`: Gestionar evento. Permite a los organizadores añadir, editar, borrar y mostrar información sobre los horarios de sus eventos.
 
+* `RF.S.15`: Gestionar evento. El servidor gestionará el evento como respuesta a las peticiones del organizador desde su propio sistema.
+
 * `RF.O.02`: Abrir evento. Permite a los organizadores abrir un evento (se les dará la posibilidad de hacerlo presencial u online). En caso de ser un evento presencial, se dará la opción de geolocalizarlo y se permitirá abrir una conexión Bluetooth para realizar el registro. Por el contrario, si es online, se generará un código QR que se comunicará a los alumnos.
 
 * `RF.S.14`: Abrir evento. El servidor abrirá el evento como respuesta a la petición del organizador.
@@ -113,6 +115,8 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.AE.02`: Consultar eventos disponibles (considerar supuesto: según la agenda/calendario).
 
+* `RF.S.16`: Devolver consulta de eventos disponibles de la petición del asistente de eventos
+
 * `RF.AE.03`: Solicitar certificado de asistencia. El asistente podrá solicitar su certificado de asistencia.
 
 * `RF.AE.04`: Confirmación de llegada del certificado. Una vez el asistente haya recibido su certificado, este deberá poder confirmar su correcta llegada.
@@ -150,6 +154,8 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | RF.S.12 | CDU23 |     4    |      6     | Generar código QR                             |
 | RF.S.13 | CDU24 |     4     |      6     | Registrar asistencia de usuarios             |
 | RF.S.14 | CDU25  | 2 | 2 | Abrir evento |
+| RF.S.15 | CDU26 | 3 | 3 | Gestionar evento|
+| RF.S.16 | CDU27 | 5 | 12 | Consultar eventos disponibles |
 
 #### Mapeado de los casos de uso (CDU) en grupos funcionales (GF):  
 
@@ -166,6 +172,8 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | GF9  | CDU13, CDU16      | Certificados de asistencia        |
 | GF10 | CDU23, CDU14, CDU24 | Registro de asistencia           |
 | GF11 | CDU4, CDU25 | Abrir evento |
+| GF12 | CDU3, CDU26 | Gestionar evento |
+| GF13 | CDU12, CDU27 | Consultar eventos disponibles
 
 
 ##  3. Diagrama de casos de uso
@@ -185,8 +193,8 @@ Para la estimación de tiempo nos hemos basado en experiencias de proyectos ante
 | Iteración  | GF    | Rf             | CDU             |  Definición                       | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |------------|-------|------------------|---------------|-----------------------------------|------------|----------|--------|----------------|---------|
 | It1        |GF1    | RF.U.01  RF.S.01 | CD1 CD2       | Login y autenticar                |     3      |    5     |   6    |         14      |    5    |
-| It2        |GF11       | RF.O.02 RF.S.14        | CD4 CD25             | Abrir evento                      |     2      |    4     |   5    |       11        |    4    |
-| It3        |       | RF.O.01        | CD3        | Gestionar eventos                      |     4      |    5     |   7    |       16        |    6    |
+| It2        |GF11   | RF.O.02 RF.S.14        | CD4 CD25             | Abrir evento                      |     2      |    4     |   5    |       11        |    4    |
+| It3        |GF12   | RF.O.01 RF.S.15     | CD3 CD26       | Gestionar eventos                      |     4      |    5     |   7    |       16        |    6    |
 | It4        |GF6    | RF.GE.01 RF.S08 | CD9 CD20       | Asignar persona curso             |     3      |    4     |   5    |       10        |    4    |
 | It5        |GF9    | RF.AE.03,RF.AE.04 RF.S04 RF.S.11| CD13 CD16 | Solicitar certificado asistencia (ACK)|  3  |    5  |   6    |       13   |    5    |
 | It6        |GF10   | RF.AE.05 RF.S.12 RF.S.13 | CD14 CD23 CD24 | Confirmación asistencia |     3      |    5     |   6    |       14        |    5    |
@@ -195,7 +203,7 @@ Para la estimación de tiempo nos hemos basado en experiencias de proyectos ante
 | It9        |GF5    | RF.O.07 RF.S.07    | CD8 CD19           | Gestionar Consulta       |     4      |    5     |   7    |       18        |    6    |
 | It10       |GF7    | RF.GE.02 RF.S.09| CD10  CD21    | informes                           |     3      |    4     |   5    |       12        |    4    |
 | It11       |GF8    | RF.AE.01  RF.S.10 | CD11  CD22   | Gestionar calendario eventos      |     4      |    5     |   6    |       16        |    5    |
-| It12       |       | RF.AE.02       | CD12       | Consultar eventos disponibles          |     2      |    4     |   5    |       10        |    3    |
+| It12       |GF13       | RF.AE.02 RF.S.16      | CD12  CDU27     | Consultar eventos disponibles          |     2      |    4     |   5    |       10        |    3    |
 | It13       |GF4    | RF.O.06 RF.S06     | CD7 CD18 | Gestionar encuesta calidad           |     4      |    5     |   7    |       16        |    5    |
 
 
