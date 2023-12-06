@@ -22,7 +22,10 @@ Hecho por Juan Córdoba y David Muñoz (5 de Diciembre)
  
 Hemos realizado un diagrama de clases de análisis de manera estática:
 
-![CDA](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/2a4d6dfb-2c43-4313-9fa4-82b8699d3ec2)  
+![CDA](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/2a4d6dfb-2c43-4313-9fa4-82b8699d3ec2) 
+ 
+![CDU25](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/c40df384-6e79-43f5-9d57-3860bd5e970d)
+
 
 Se necesita un diagrama de análisis para el organizador de eventos y otro para el servidor.
 
