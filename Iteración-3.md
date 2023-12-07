@@ -1,0 +1,22 @@
+La iteración 3 corresponde al **GF12** que contiene el **CDU3** y **CDU26** (Gestionar eventos), cumpliendo los requisitos funcionales `RF.O.01`, `RF.S.15` respectivamente. El organizador podrá añadir, editar, borrar y mostrar información sobre los horarios de sus eventos.  
+
+# 1. REQUISITOS
+Hecho por Juan Córdoba y David Muñoz (7 de Diciembre)  
+
+Tenemos como requisito que el organizador sea capaz de gestionar sus eventos y el sistema gestione los eventos como respuesta a las peticiones del organizador.  
+Al tener diferentes opciones, existen varios escenarios posibles:   
+
+![Escenario añadir](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/056605f8-f528-498a-bb4c-411886926155)
+![Escenario editar](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/c2f8de86-5a6f-4bd0-888a-e3f4f12cb1ec)
+![Escenario borrar](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/d1d96d37-f7da-4e5b-b1dd-4198d7cb3f5b)
+![Escenario mostrar](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/a0563a3e-b6a8-4518-ae40-3df2ef522f1d)
+
+# 2. ANÁLISIS
+Hecho por Juan Córdoba y David Muñoz (7 de Diciembre)  
+
+Hemos realizado un diagrama de clases de análisis para el organizador y otro para el servidor:  
+
+![Análisis O](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/8f2e7d4c-4829-4f68-9e0f-c25751316155)
+![Análisis S](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/0604b2c2-cca9-457c-9ad7-fc23e6946991)
+
+# 3. DISEÑO
