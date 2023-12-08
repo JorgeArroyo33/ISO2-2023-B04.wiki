@@ -142,3 +142,6 @@ Para hacer el versionado de los archivos .vpp, hemos decidido continuar con la "
 * El **Patch** no varia, se usara para indicar cualquier error que hemos corregido en el archivo.
 * Cabe destacar que la versión 0.0.0 del archivo .vpp, corresponde con los diagramas de los diferentes casos de uso.
 
+
+# 5. Calendario de la planificación
+<img width="932" alt="Calendario Planificacion" src="https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/134279611/6e631c5d-921f-4127-965f-32dd6c093151">
