@@ -26,3 +26,5 @@ Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas imp
 
 El diagrama realizado para el sistema del organizador de eventos es el siguiente:
 
+![Gestionar_Evento_Organizador](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/c3671bdc-5eb2-4482-aa0f-582bf13aa23e)
+![Gestionar_Evento_Server](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/4c688f4e-a2fe-4ef7-be7c-8320097fb46f)
