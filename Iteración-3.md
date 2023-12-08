@@ -20,7 +20,7 @@ Hemos realizado un diagrama de clases de análisis para el organizador y otro pa
 ![Análisis S](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/0604b2c2-cca9-457c-9ad7-fc23e6946991)
 
 # 3. DISEÑO
-Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba (5 de Diciembre)
+Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba (7 de Diciembre)
 
 Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas implicados de la funcionalidad de Gestionar eventos.
 
