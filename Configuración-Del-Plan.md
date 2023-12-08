@@ -144,4 +144,5 @@ Para hacer el versionado de los archivos .vpp, hemos decidido continuar con la "
 
 
 # 5. Calendario de la planificación
+
 <img width="932" alt="Calendario Planificacion" src="https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/134279611/6e631c5d-921f-4127-965f-32dd6c093151">
