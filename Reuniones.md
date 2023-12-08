@@ -68,7 +68,7 @@ La reunión duro 1 hora y asistió todo el equipo
 
 # REUNIÓN #7 (07/12/2023)
 
-en esta reunión decidimos la forma final en la que vamos a ir organizando todos los componentes de nuestro proyecto, quedando se la siguiente manera.
+En esta reunión decidimos la forma final en la que vamos a ir organizando todos los componentes de nuestro proyecto, quedando se la siguiente manera.
 
 SERVIDOR
 * Componente 1 (Server_Autenticar): Este componente agrupará todos los requisitos relacionados con el servicio de autenticación del servidor. Los requisitos pertenecientes a este componente son: RF.S.01.
