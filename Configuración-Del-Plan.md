@@ -58,8 +58,53 @@ Para la creación de esta rama, se utilizarán los pasos comentados anteriorment
 
 La rama `master` se concibe como la rama de producción, donde se encuentra el código que está listo para ser desplegado en un entorno de producción. En esta rama se encontrarán las versiones de nuestro producto que se pueden subir a producción.
 
+## Rama de componentes
 
-# 3. Versiones
+Se creará una rama especifica para cada componente de cada sistema desarrollado. La nomenclatura de estas ramas será la siguiente: *Sistema_Componente*. (Respetando las mayúsculas).
+
+## Rama de funcionalidad
+
+Se creará una rama especifica para cada funcionalidad perteneciente a un componente de cada sistema desarrollado. La nomenclatura será *nombre_funcionalidad_sistema*. (Respetando las minúsculas)
+
+## Croquis de las ramas 
+
+***Nota**: Este diagrama no sigue al pie de la letra en la iteración 1 las ramas anteriormente propuestas, ya que, nos hemos dado cuenta tarde. 
+
+![Grafo](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/ee97c5cd-63d8-42ea-872d-6002c7cbd7c5)
+
+Para verlo mejor, pinchar en *abrir en una nueva pestaña*
+
+# 3. Componentes del sistema
+
+**SERVIDOR**
+* `Componente 1` (Server_Autenticar): Este componente agrupará todos los requisitos relacionados con el servicio de autenticación del servidor. Los requisitos pertenecientes a este componente son: RF.S.01.
+* `Componente 2` (Server_Eventos): Este componente agrupará todos los requisitos relacionados con los eventos. Los requisitos pertenecientes a este componente son: RF.S.15, RF.S.14, RF.S.07 y RF.S.16.
+* `Componente 3` (Server_Encuestas_Calidad): Este componente agrupará todos los requisitos relacionados con las encuestas de calidad. Los requisitos pertenecientes a este componente son: RF.S.05 y RF.S.06.
+* `Componente 4` (Server_Asistencia): Este componente agrupará todos los requisitos relacionados con la                  asistencia. Los requisitos pertenecientes a este componente son: RF.S.02, RF.S.03, RF.S.04, RF.S.11 y RF.S.12 y RF.S.13.
+* `Componente 5` (Server_Cursos): Los requisitos pertenecientes a este componente son: RF.S.08.
+* `Componente 6` (Server_Informes): Los requisitos pertenecientes a este componente son: RF.S.09.
+* `Componente 7` (Server_Calendario): Los requisitos pertenecientes a este componente son: RF.S.10.
+
+**ORGANIZADOR**
+* `Componente 1` (User_Autenticar): Este componente es común a todos los tipos de usuario. Los requisitos pertenecientes a este componente son: RF.U.01.
+* `Componente 2` (Organizador_Eventos): Este componente agrupará todos los requisitos relacionados con los eventos del sistema del organizador. Los requisitos pertenecientes a este componente son: RF.O.01, RF.0.02 y RF.0.07.
+* `Componente 3` (Organizador_Certificado_Asistencia): Los requisitos pertenecientes a este componente son: RF.O.03 y RF.O.04.
+* `Componente 4` (Organizador_Encuestas_Calidad): Los requisitos pertenecientes a este componente son: RF.O.05 y RF.O.06.
+
+**GESTOR**
+* `Componente 1` (User_Autenticar): Este componente es común a todos los tipos de usuario. Los requisitos pertenecientes a este componente son: RF.U.01.
+* `Componente 2` (Gestor_Cursos): Los requisitos pertenecientes a este componente son: RF.GE.01.
+* `Componente 3` (Gestor_Informes): Los requisitos pertenecientes a este componente son: RF.GE.02.
+
+**ASISTENTE**
+* `Componente 1` (User_Autenticar): Este componente es común a todos los tipos de usuario. Los requisitos pertenecientes a este componente son: RF.U.01.
+* `Componente 2` (Asistente_Calendario): Los requisitos pertenecientes a este componente son: RF.AE.01.
+* `Componente 3` (Asistente_Eventos): Los requisitos pertenecientes a este componente son: RF.AE.02.
+* `Componente 4` (Asistente_Asistencia): Los requisitos pertenecientes a este componente son: RF.AE.03, RF.AE.04 y RF.AE.05 .
+
+Los componentes podrán tener distintas versiones.
+
+# 4. Versiones
 
 Para nuestra configuración de versiones vamos a seguir la estructura común de "Major.minor.patch".Donde comenzaremos con la versión 0.0.0, cuando alcancemos una versión que sea estable será la versión 1.0.0. Incrementando en 1 la unidad minor en cada iteración según vayamos agregando nuevas funcionalidades que sean compatibles con la versión anterior.
 Es decir cuando finalizamos una interacción aumentamos la unidad minor y restablecemos patch a 0.
@@ -135,7 +180,7 @@ La fase beta del desarrollo ha de incorporar todas las funciones de los sistemas
 Después de haber concluido con la versión beta, el sistema esta listo para ser entregado al cliente y es capaz de ser mantenible por el equipo de desarrollo así como es capaz de incorporar nuevas funcionalidades que el cliente desee. 
 
 
-# 4. Versiones de los archivos VPP
+# 5. Versiones de los archivos VPP
 Para hacer el versionado de los archivos .vpp, hemos decidido continuar con la "Semantic Versioning", pero de una manera un tanto diferente.
 * El **Major** representa la interacción en la que estamos haciendo modificaciones del archivo .vpp
 * El **Minor** tendrá dos posibles valores, los cuales serán 1 o 2, en los que cada uno representan que se están implementando un diagrama de análisis o de diseño respectivamente.
@@ -143,6 +188,6 @@ Para hacer el versionado de los archivos .vpp, hemos decidido continuar con la "
 * Cabe destacar que la versión 0.0.0 del archivo .vpp, corresponde con los diagramas de los diferentes casos de uso.
 
 
-# 5. Calendario de la planificación
+# 6. Calendario de la planificación
 
 <img width="932" alt="Calendario Planificacion" src="https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/134279611/6e631c5d-921f-4127-965f-32dd6c093151">
