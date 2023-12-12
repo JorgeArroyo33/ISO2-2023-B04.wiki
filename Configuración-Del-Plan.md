@@ -188,6 +188,22 @@ Para hacer el versionado de los archivos .vpp, hemos decidido continuar con la "
 * El **Patch** no varia, se usara para indicar cualquier error que hemos corregido en el archivo.
 * Cabe destacar que la versión 0.0.0 del archivo .vpp, corresponde con los diagramas de los diferentes casos de uso.
 
+Además, en *Diseño* se ha estructurado el proyecto de la siguiente manera:
+
+```
+Design Model/
+|-- Sistema/
+|   |-- Componente/
+|   |   |-- Funcionalidad/
+|   |   |   |-- Diagramas de clases 
+|   |   |-- Sistema_Domain/
+|   |   |   |-- Todas las clases pertenecientes al dominio del sistema
+|   |   |-- Sistema_Persistence/
+|   |   |   |-- Todas las clases pertenecientes a la persistencia del sistema
+|   |   |-- Sistema_Presentacion/
+|   |   |   |-- Todas las clases pertenecientes a la presentacion del sistema
+```
+
 
 # 6. Calendario de la planificación
 
