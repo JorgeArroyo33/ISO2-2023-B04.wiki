@@ -31,3 +31,5 @@ El diagrama realizado para el sistema del gestor de eventos es el siguiente:
 
 ![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/a773351f-74a0-4658-b403-da8a95462056)
 
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/4fb99b30-5490-4731-8be3-b8311106cfed)
+
