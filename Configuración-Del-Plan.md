@@ -68,7 +68,8 @@ Se creará una rama especifica para cada funcionalidad perteneciente a un compon
 
 ## Croquis de las ramas 
 
-***Nota**: Este diagrama no sigue al pie de la letra en la iteración 1 las ramas anteriormente propuestas, ya que, nos hemos dado cuenta tarde. 
+>[!Note]
+> Este diagrama no refleja al pie de la letra la iteración 1 (nos hemos dado cuenta a partir de la iteración 2)
 
 ![Grafo](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/ee97c5cd-63d8-42ea-872d-6002c7cbd7c5)
 
