@@ -9,6 +9,8 @@ Para la solicitud de generación tenemos como escenario:
 
 ![Escenario solicitar](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/7b4b0a33-4f5c-4502-9e00-a727f9afb5ff)  
 
+Para la firma el escenario es el siguiente:  
+
 ![Escenario firmar](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/2d7ee08b-1adc-484c-9f5c-f3a3d9a41ff9)  
 
 # 2. ANÁLISIS
