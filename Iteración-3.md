@@ -28,3 +28,8 @@ El diagrama realizado para el sistema del organizador de eventos es el siguiente
 
 ![Gestionar_Evento_Organizador](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/c3671bdc-5eb2-4482-aa0f-582bf13aa23e)
 ![Gestionar_Evento_Server](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/4c688f4e-a2fe-4ef7-be7c-8320097fb46f)
+
+# 4. IMPLEMENTACIÓN
+Dado que el desarrollo de los diagramas se hicieron de forma errónea, la implementación se vio afectada ya que arrastró este fallo, con lo que a la hora de subir el respectivo código, en vez de subirlo al proyecto Maven asociado a las ramas de Servidor y Gestor, se subió en un único proyecto y de forma manual en vez de hacerlo directamente desde Eclipse, ya que al estar las dos partes en el mismo proyecto Maven, cuando sincronizábamos la parte del servidor, no nos dejaba sincronizar la del gestor y viceversa.
+
+Una vez descubierto este fallo, a partir de las siguientes iteraciones se va a realizar la implementación de manera correcta.
