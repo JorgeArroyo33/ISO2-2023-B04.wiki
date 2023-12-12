@@ -70,37 +70,38 @@ La reunión duro 1 hora y asistió todo el equipo
 
 En esta reunión decidimos la forma final en la que vamos a ir organizando todos los componentes de nuestro proyecto, quedando se la siguiente manera.
 
-SERVIDOR
-* Componente 1 (Server_Autenticar): Este componente agrupará todos los requisitos relacionados con el servicio de autenticación del servidor. Los requisitos pertenecientes a este componente son: RF.S.01.
-* Componente 2 (Server_Eventos): Este componente agrupará todos los requisitos relacionados con los eventos. Los requisitos pertenecientes a este componente son: RF.S.15, RF.S.14, RF.S.07 y RF.S.16.
-* Componente 3 (Server_Encuestas_Calidad): Este componente agrupará todos los requisitos relacionados con las encuestas de calidad. Los requisitos pertenecientes a este componente son: RF.S.05 y RF.S.06.
-* Componente 4 (Server_Certificado_Asistencia): Este componente agrupará todos los requisitos relacionados con los certificados de asistencia. Los requisitos pertenecientes a este componente son: RF.S.02, RF.S.03, RF.S.04 y RF.S.11.
-* Componente 5 (Server_Cursos): Los requisitos pertenecientes a este componente son: RF.S.08.
-* Componente 6 (Server_Informes): Los requisitos pertenecientes a este componente son: RF.S.09.
-* Componente 7 (Server_Asistencia): Los requisitos pertenecientes a este componente son: RF.S.12 y RF.S.13.
-* Componente 8 (Server_Calendario): Los requisitos pertenecientes a este componente son: RF.S.10.
-ORGANIZADOR
-* Componente 1 (User_Autenticar): Este componente es común a todos los tipos de usuario. Los requisitos pertenecientes a este componente son: RF.U.01.
-* Componente 2 (Organizador_Eventos): Este componente agrupará todos los requisitos relacionados con los eventos del sistema del organizador. Los requisitos pertenecientes a este componente son: RF.O.01, RF.0.02 y RF.0.07.
-* Componente 3 (Organizador_Certificado_Asistencia): Los requisitos pertenecientes a este componente son: RF.O.03 y RF.O.04.
-* Componente 4 (Organizador_Encuestas_Calidad): Los requisitos pertenecientes a este componente son: RF.O.05 y RF.O.06.
-GESTOR
-* Componente 1 (User_Autenticar): Este componente es común a todos los tipos de usuario. Los requisitos pertenecientes a este componente son: RF.U.01.
-* Componente 2 (Gestor_Cursos): Los requisitos pertenecientes a este componente son: RF.GE.01.
-* Componente 3 (Gestor_Informes): Los requisitos pertenecientes a este componente son: RF.GE.02.
+**SERVIDOR**
+* `Componente 1` (Server_Autenticar): Este componente agrupará todos los requisitos relacionados con el servicio de autenticación del servidor. Los requisitos pertenecientes a este componente son: RF.S.01.
+* `Componente 2` (Server_Eventos): Este componente agrupará todos los requisitos relacionados con los eventos. Los requisitos pertenecientes a este componente son: RF.S.15, RF.S.14, RF.S.07 y RF.S.16.
+* `Componente 3` (Server_Encuestas_Calidad): Este componente agrupará todos los requisitos relacionados con las encuestas de calidad. Los requisitos pertenecientes a este componente son: RF.S.05 y RF.S.06.
+* `Componente 4` (Server_Asistencia): Este componente agrupará todos los requisitos relacionados con la                  asistencia. Los requisitos pertenecientes a este componente son: RF.S.02, RF.S.03, RF.S.04, RF.S.11 y RF.S.12 y RF.S.13.
+* `Componente 5` (Server_Cursos): Los requisitos pertenecientes a este componente son: RF.S.08.
+* `Componente 6` (Server_Informes): Los requisitos pertenecientes a este componente son: RF.S.09.
+* `Componente 7` (Server_Calendario): Los requisitos pertenecientes a este componente son: RF.S.10.
 
-ASISTENTE
-* Componente 1 (User_Autenticar): Este componente es común a todos los tipos de usuario. Los requisitos pertenecientes a este componente son: RF.U.01.
-* Componente 2 (Asistente_Calendario): Los requisitos pertenecientes a este componente son: RF.AE.01.
-* Componente 3 (Asistente_Eventos): Los requisitos pertenecientes a este componente son: RF.AE.02.
-* Componente 4 (Asistente_Certificado_Asistencia): Los requisitos pertenecientes a este componente son: RF.AE.03 y RF.AE.04.
-* Componente 5 (Asistente_Asistencia): Los requisitos pertenecientes a este componente son: RF.AE.05.
-Esto supondría que en distintas iteracciones podamos tocar un mismo componente, lo que provocaría que este cambiase de una versión a otra. Ej: la it2 desarrolla la funcionalidad de abrir evento por parte del organizador (pertenece al componente Organizador_Eventos) y la it3 desarrolla la funcionalidad de gestionar los eventos (también pertenece al componente Organizador_Eventos). De este modo, al acabar la iteración 2 tendremos el componente Organizador_Eventos 0.1.0 y al acabar la iteración 3, este pasará a ser el componente Organizador_Eventos 0.2.0.
+**ORGANIZADOR**
+* `Componente 1` (User_Autenticar): Este componente es común a todos los tipos de usuario. Los requisitos pertenecientes a este componente son: RF.U.01.
+* `Componente 2` (Organizador_Eventos): Este componente agrupará todos los requisitos relacionados con los eventos del sistema del organizador. Los requisitos pertenecientes a este componente son: RF.O.01, RF.0.02 y RF.0.07.
+* `Componente 3` (Organizador_Certificado_Asistencia): Los requisitos pertenecientes a este componente son: RF.O.03 y RF.O.04.
+* `Componente 4` (Organizador_Encuestas_Calidad): Los requisitos pertenecientes a este componente son: RF.O.05 y RF.O.06.
+
+**GESTOR**
+* `Componente 1` (User_Autenticar): Este componente es común a todos los tipos de usuario. Los requisitos pertenecientes a este componente son: RF.U.01.
+* `Componente 2` (Gestor_Cursos): Los requisitos pertenecientes a este componente son: RF.GE.01.
+* `Componente 3` (Gestor_Informes): Los requisitos pertenecientes a este componente son: RF.GE.02.
+
+**ASISTENTE**
+* `Componente 1` (User_Autenticar): Este componente es común a todos los tipos de usuario. Los requisitos pertenecientes a este componente son: RF.U.01.
+* `Componente 2` (Asistente_Calendario): Los requisitos pertenecientes a este componente son: RF.AE.01.
+* `Componente 3` (Asistente_Eventos): Los requisitos pertenecientes a este componente son: RF.AE.02.
+* `Componente 4` (Asistente_Asistencia): Los requisitos pertenecientes a este componente son: RF.AE.03, RF.AE.04 y RF.AE.05 .
+
+Esto supondría que en distintas iteraciones podamos tocar un mismo componente, lo que provocaría que este cambiase de una versión a otra. Ej: la it2 desarrolla la funcionalidad de abrir evento por parte del organizador (pertenece al componente Organizador_Eventos) y la it3 desarrolla la funcionalidad de gestionar los eventos (también pertenece al componente Organizador_Eventos). De este modo, al acabar la iteración 2 tendremos el componente Organizador_Eventos 0.1.0 y al acabar la iteración 3, este pasará a ser el componente Organizador_Eventos 0.2.0.
 
 Además, a nivel de ramas, se podría hacer de la siguiente forma:
-Se mantienen la rama main y las ramas de cada sistema (Servidor, Usuario, Organizador, Gestor y Asistente).
-De cada sistema, se abrirá una rama con el nombre del componente que vamos a desarrollar. Por ejemplo, para la iteración 2 se abrirá una rama desde Organizador que se llame Organizador_Eventos.
-Dentro de cada rama de componente, se abrirá una rama para desarrollar la funcionalidad correspondiente. Por ejemplo, en la iteración 2, de la rama Organizador_Eventos, saldrá otra rama llamada Abrir_Evento.
-Al acabar la iteración, se hará merge de la rama de funcionalidad a la de componente y, posteriormente, se hará otro merge de la rama de componente a la del sistema.
+- Se mantienen la rama main y las ramas de cada sistema (Servidor, Usuario, Organizador, Gestor y Asistente).
+- De cada sistema, se abrirá una rama con el nombre del componente que vamos a desarrollar. Por ejemplo, para la iteración 2 se abrirá una rama desde Organizador que se llame Organizador_Eventos.
+- Dentro de cada rama de componente, se abrirá una rama para desarrollar la funcionalidad correspondiente. Por ejemplo, en la iteración 2, de la rama Organizador_Eventos, saldrá otra rama llamada Abrir_Evento.
+- Al acabar la iteración, se hará merge de la rama de funcionalidad a la de componente y, posteriormente, se hará otro merge de la rama de componente a la del sistema.
 
 Aclarado este punto, decir que la reunión duro 1 hora y asistieron todos los componentes del grupo.
