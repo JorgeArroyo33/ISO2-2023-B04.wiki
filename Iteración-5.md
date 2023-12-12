@@ -1,0 +1,21 @@
+La iteración 5 corresponde con el **GF2** que son los **CDU5** y **CDU15** (Solicitar y firmar certificados) y cumple con los requisitos funcionales `RF.O.03`, `RF.O.04` y `RF.S.02`. El organizador de evento solicita la generación de certificados al servidor.
+
+# 1. REQUISITOS
+Hecho por Juan Córdoba y David Muñoz (12 de Diciembre)  
+
+Los requisitos que se cumplen son que el organizador pueda solicitar la generación de certificados de asistencia, éste firma digitalmente para poder generar el certificado y por último el servidor genera el certificado firmado.  
+
+Para la solicitud de generación tenemos como escenario:  
+
+![Escenario solicitar](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/7b4b0a33-4f5c-4502-9e00-a727f9afb5ff)  
+
+![Escenario firmar](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/2d7ee08b-1adc-484c-9f5c-f3a3d9a41ff9)  
+
+# 2. ANÁLISIS
+Hecho por Juan Córdoba y David Muñoz (12 de Diciembre)  
+
+Hemos realizado un diagrama de clases de análisis para el organizador y otro para el servidor:  
+
+![DOrganizador](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/e8d64ffc-b937-43a2-b38b-2daa710494c7)  
+
+![DServidor](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/d56c309f-be8b-4187-851c-bdc2ba27c136)
