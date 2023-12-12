@@ -45,4 +45,8 @@ El diagrama realizado para el servidor es el siguiente:
 
 ![Abrir_Evento_Server](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/8b0c2b79-300b-4272-a5b5-593c8139469d)
 
+4. IMPLEMENTACIÓN
+Dado que el desarrollo de los diagramas se hicieron de forma errónea, la implementación se vio afectada ya que arrastró este fallo, con lo que a la hora de subir el respectivo código, en vez de subirlo al proyecto Maven asociado a las ramas de Servidor y Gestor, se subió en un único proyecto y de forma manual en vez de hacerlo directamente desde Eclipse, ya que al estar las dos partes en el mismo proyecto Maven, cuando sincronizábamos la parte del servidor, no nos dejaba sincronizar la del gestor y viceversa.
+
+Una vez descubierto este fallo, a partir de las siguientes iteraciones (No la 3, ya que en esta tambien se ha arrastrado este fallo), se va a realizar la implementación de manera correcta.
 
