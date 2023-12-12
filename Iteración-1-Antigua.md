@@ -24,3 +24,8 @@ Para la parte de diseño hemos realizado la parte estática de un modelo de dise
 
 ![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/5711ef20-1f8b-4d81-97dc-77d1f8a3d5a9)
 ![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/ee31e9da-97a2-474b-aabe-a288c43f57da)
+
+# 4.Implementación
+Dado que el desarrollo de los diagramas se hicieron de forma errónea, la implementación se vio afectada ya que arrastró este fallo, con lo que a la hora de subir el respectivo código, en vez de subirlo al proyecto Maven asociado a las ramas de Servidor y Gestor, se subió en un único proyecto y de forma manual en vez de hacerlo directamente desde Eclipse, ya que al estar las dos partes en el mismo proyecto Maven, cuando sincronizábamos la parte del servidor, no nos dejaba sincronizar la del gestor y viceversa.
+
+Una vez descubierto este fallo, a partir de las siguientes iteraciones (No la 2 y la 3, ya que en estas tambien se ha arrastrado este fallo), se va a realizar la implementación de manera correcta.
