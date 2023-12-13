@@ -21,3 +21,15 @@ Hemos realizado un diagrama de clases de análisis para el organizador y otro pa
 ![DOrganizador](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/e8d64ffc-b937-43a2-b38b-2daa710494c7)  
 
 ![DServidor](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/d56c309f-be8b-4187-851c-bdc2ba27c136)
+
+# 3. DISEÑO
+Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba (13 de Diciembre)
+
+Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas implicados de la funcionalidad de Solicitar y firmar certificados.
+
+El diagrama realizado para el sistema de los asistentes de eventos es el siguiente:
+
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/94e0358e-4a2a-4ae9-b9cc-41f1f5360783)
+
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/c7a91370-f8e0-4083-98f8-c1218e277e09)
+
