@@ -122,8 +122,11 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 * `RF.AE.04`: Confirmación de llegada del certificado. Una vez el asistente haya recibido su certificado, este deberá poder confirmar su correcta llegada.
 * `RF.AE.05`: Confirmación de asistencia (QR, Bluetooth, Número). El asistente podrá confirmar su asistencia a través de un QR generado por el servidor, conectarse a través del bluetooth o confirmando un número.
 
-* `RF.S.11`: Confirmación de la llegada correcta del certificado. El sistema confirmará de vuelta, cerrando así el proceso de solicitud del certificado de asistencia.  
-* `RF.S.12`: Generación de código QR. El sistema generará un código QR para que el usuario pueda confirmar la asistencia. 
+* `RF.S.11`: Confirmación de la llegada correcta del certificado. El sistema confirmará de vuelta, cerrando así el proceso de solicitud del certificado de asistencia.
+
+* `RF.S.12`: Generación de código QR. El sistema generará un código QR para que el usuario pueda confirmar la asistencia.
+
+* `RF.S.13`: Registrar asistencia de usuarios. El sistema registrará a los asistentes que hayan confirmado su asistencia a través de QR, Bluetooth o confirmando un número.
 
 ##### Mapeado AE:
 
