@@ -83,8 +83,8 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 |--------|-------|-----------|------------|-------------------------------|
 | RF.O.01| CDU3  |     3      |    3      | Gestionar eventos             |           
 | RF.O.02| CDU4  |     2      |    2      | Abrir eventos                 |
-| RF.O.03| CDU5  |     5      |    7      | Solicitar generación de certificados| 
-| RF.O.04| CDU5  |     5      |    7     | Firmar digitalmente certificados |
+| RF.O.03| CDU5  |     4      |    5      | Solicitar generación de certificados| 
+| RF.O.04| CDU5  |     4      |    5     | Firmar digitalmente certificados |
 | RF.O.05| CDU6  |     5      |    8      | Solicitar encuesta de calidad | 
 | RF.O.06| CDU7  |     6      |   13       | Gestionar encuesta de calidad | 
 | RF.O.07| CDU8  |     5      |   9       | Gestionar consulta           | 
@@ -134,8 +134,8 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 |---------|-------|-----------|-----------|----------------------------------------|
 | RF.AE.01| CDU11 |     5     |      11     | Gestionar calendario eventos            |
 | RF.AE.02| CDU12 |     5      |      12     | Consultar eventos disponibles            |
-| RF.AE.03| CDU13 |    4      |     5     | Solicitar certificados de asistencia    |
-| RF.AE.04| CDU13 |     4      |     5      | Confirmación de llegada del certificado |
+| RF.AE.03| CDU13 |    5      |     7     | Solicitar certificados de asistencia    |
+| RF.AE.04| CDU13 |     5      |     7      | Confirmación de llegada del certificado |
 | RF.AE.05| CDU14 |      4     |      6     | Confirmación de asistencia (QR, num, bluetooth) |  
 
 
