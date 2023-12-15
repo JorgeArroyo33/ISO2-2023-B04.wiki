@@ -63,7 +63,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.S.03`: Enviar certificado al alumno por correo electrónico. Una vez generado el documento firmado, se le enviará al alumno vía mail.
 
-* `RF.S.04`: Almacenar certificado. La aplicación contará con un apartado en el que se podrán visualizar los certificados pasados (podrán verlos tanto los organizadores como los alumnos).
+* `RF.O.08`: Historial certificado. La aplicación contará con un apartado en el que se podrán visualizar los certificados pasados (podrán verlos tanto los organizadores como los alumnos).
 
 * `RF.O.05`: Solicitar encuesta de calidad al servidor. Se le dará la opción al organizador de solicitar encuestas de calidad que se les enviarán a los asistentes para recibir feedback sobre su evento.
 
@@ -88,6 +88,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | RF.O.05| CDU6  |     5      |    8      | Solicitar encuesta de calidad | 
 | RF.O.06| CDU7  |     6      |   13       | Gestionar encuesta de calidad | 
 | RF.O.07| CDU8  |     5      |   9       | Gestionar consulta           | 
+| RF.O.08| CDU28  |     5      |   7       | Historial certificado           |
 
 
 #### **Requisitos funcionales de los gestores de evento (y los de sistema que sean necesarios):**
@@ -127,6 +128,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 * `RF.S.12`: Generación de código QR. El sistema generará un código QR para que el usuario pueda confirmar la asistencia.
 
 * `RF.S.13`: Registrar asistencia de usuarios. El sistema registrará a los asistentes que hayan confirmado su asistencia a través de QR, Bluetooth o confirmando un número.
+* `RF.AE.06`: La aplicación contará con un apartado en el que se podrán visualizar los certificados pasados (podrán verlos tanto los organizadores como los alumnos).
 
 ##### Mapeado AE:
 
@@ -137,6 +139,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | RF.AE.03| CDU13 |    5      |     7     | Solicitar certificados de asistencia    |
 | RF.AE.04| CDU13 |     5      |     7      | Confirmación de llegada del certificado |
 | RF.AE.05| CDU14 |      4     |      6     | Confirmación de asistencia (QR, num, bluetooth) |  
+| RF.AE.06| CDU29 |      5     |      7     | Historial certificado | 
 
 
 
