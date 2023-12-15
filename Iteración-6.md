@@ -26,8 +26,8 @@ Hemos realizado un diagrama de clases de análisis para el asistente y otro para
 
 ![DServer](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/5a32fa23-8499-4f84-809d-6b7584927d9a)
 
->![NOTA]  
-Hemos juntado los CDU23 y CDU24 en el diagrama porque el servidor genera métodos para que los asistentes puedan registrarse y también crea un evento para recoger las asistencias registradas.
+>[!NOTE]  
+> Hemos juntado los CDU23 y CDU24 en el diagrama porque el servidor genera métodos para que los asistentes puedan registrarse y también crea un evento para recoger las asistencias registradas.
 
 
 
