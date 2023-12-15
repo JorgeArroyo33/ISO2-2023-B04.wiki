@@ -202,7 +202,7 @@ Para la estimación de tiempo nos hemos basado en experiencias de proyectos ante
 | It4        |GF6    | RF.GE.01 RF.S08 | CD9 CD20       | Asignar persona curso             |     3      |    4     |   5    |       10        |    4    |
 | It5       |GF2    | RF.O.03,RF.O.04 RF.S.02| CD5 CD15    | Solicitar y firmar certificados|     3      |   5     |   6    |       13        |    5    |
 | It6        |GF10   | RF.AE.05 RF.S.12 RF.S.13 | CD14 CD23 CD24 | Confirmación asistencia |     3      |    5     |   6    |       14        |    5    |
-| It7        |GF9    | RF.AE.03,RF.AE.04 RF.S04 RF.S.11| CD13 CD16 | Solicitar certificado asistencia (ACK)|  3  |    4  |   5    |       11   |    4    |
+| It7        |GF9    | RF.AE.03,RF.AE.04 RF.S.03 RF.S.04 RF.S.11| CD13 CD16 | Solicitar certificado asistencia (ACK)|  3  |    4  |   5    |       11   |    4    |
 | It8        |GF3    | RF.O.05 RF.S.05     | CD6  CD17    |Encuesta calidad                 |     2      |    4     |   5    |       10        |    4    |
 | It9        |GF5    | RF.O.07 RF.S.07    | CD8 CD19           | Gestionar Consulta       |     4      |    5     |   7    |       18        |    6    |
 | It10       |GF7    | RF.GE.02 RF.S.09| CD10  CD21    | informes                           |     3      |    4     |   5    |       12        |    4    |
