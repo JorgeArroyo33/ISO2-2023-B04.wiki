@@ -1,4 +1,4 @@
-La iteración 2 corresponde al GF11 (casos de uso CDU4 y CD25) que cumple los requisitos funcionales `RF.O.02`, `RF.S.12`. El usuario hace login con sus credenciales, el sistema las comprueba autenticándolo y si son correctas se inicializa el entorno de la aplicación.  
+La iteración 2 corresponde al **GF11** que contiene los **CDU4** y **CD25** (Abrir Evento), que cumple los requisitos funcionales `RF.O.02`, `RF.S.12`. El organizador podrá abrir un evento, presencial u online, con diferentes opciones para registrar a los alumnos.  
 
 # 1. REQUISITOS
 Hecho por Juan Córdoba y David Muñoz (5 de Diciembre)  
