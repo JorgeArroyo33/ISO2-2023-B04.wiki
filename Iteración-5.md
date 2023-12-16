@@ -33,3 +33,11 @@ El diagrama realizado para el sistema de los asistentes de eventos es el siguien
 
 ![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/c7a91370-f8e0-4083-98f8-c1218e277e09)
 
+# 4. IMPLEMENTACIÓN
+Se realizó la implementación pero con algunas dificultades, ya que una vez mas, encontrábamos fallos a la hora de la sincronización de archivos entre el GitHub y el Eclipse que contiene los proyectos y módulos Maven correspondientes. Para intentar solucionar estos fallos se borraron archivos de la rama Server y Organizador que ya se habían subido en commits de iteraciones anteriores.
+Una vez re subidos los archivos conseguimos realizar la implementacíon correspondiente a esta iteración.
+
+## Aclaración a día 16/12/2023
+Debido a fallos que nos estaban surgiendo con el GitHub y el Eclipse en conjunto (Sincronizar ramas, proyectos, módulos, etc) nos vimos en la obligación de borrar todo los referente al lado del servidor y volver a re subirlo para que se nos solucionasen esos fallos. Una vez hecho, los fallos quedaron solucionados y pudimos trabajar de forma correcta. 
+
+Esto se realizó en la rama Servidor y en todo su contenido que había subido en la iteraciones 1, 2, 3, 4 y 5
