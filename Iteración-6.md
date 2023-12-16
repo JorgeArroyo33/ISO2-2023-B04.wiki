@@ -31,4 +31,8 @@ Hemos realizado un diagrama de clases de análisis para el asistente y otro para
 
 
 
+# 4. IMPLEMENTACIÓN
+Para realizar la implementación de lo correspondiente a esta iteraccion tuvimos que borrar todo el contenido de la rama del servidor ya que no podíamos acceder de forma correcta a los archivos que ya habíamos subido en esta rama desde Eclipse, con lo que nos tocó volver a re subir todas las iteraciones anteriores. Lo positivo de esto es que parece ser que ya hemos encontrado porque siempre nos estaba dado fallos el GitHub en conjunto con el Eclipse, y era que no estábamos creando los módulos y proyectos Maven de forma correcta según la rama en la que estábamos situados desde el Eclipse.
+Esto queda aclarado en un subapartado llamado **"Aclaracion"** que se a añadido a la parte de la implementación de las iteraciones anteriores
 
+Después de solucionar todos estos fallos, se subió de forma correcta en las ramas correspondientes todo lo correspondiente a esta iteracion.
