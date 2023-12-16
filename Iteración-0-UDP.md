@@ -61,21 +61,19 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.S.02`: Generar el certificado firmado. El sistema generará el certificado ya firmado  por el organizador.
 
-* `RF.S.03`: Enviar certificado al alumno por correo electrónico. Una vez generado el documento firmado, se le enviará al alumno vía mail.
-
-* `RF.S.04`: Almacenar certificado. La aplicación contará con un apartado en el que se podrán visualizar los certificados pasados (podrán verlos tanto los organizadores como los alumnos).
+* `RF.S.03`: Enviar certificado al alumno por correo electrónico. Una vez generado el documento firmado, y el asistente haya solicitado el certificado se se le enviará al alumno vía mail.
 
 * `RF.O.05`: Solicitar encuesta de calidad al servidor. Se le dará la opción al organizador de solicitar encuestas de calidad que se les enviarán a los asistentes para recibir feedback sobre su evento.
 
-* `RF.S.05`: Generar encuesta de calidad y lanzarla. El servidor generará la encuesta y se la enviará al organizador.
+* `RF.S.04`: Generar encuesta de calidad y lanzarla. El servidor generará la encuesta y se la enviará al organizador.
 
 * `RF.O.06`: Gestionar encuesta de calidad. El organizador podrá gestionar su encuesta (mandarla al alumnado, ver los resultados…).
 
-* `RF.S.06`: Gestionar encuesta de calidad. Cuando el organizador quiera mandar la encuesta al alumnado, solicitará al servidor hacerlo.
+* `RF.S.05`: Gestionar encuesta de calidad. Cuando el organizador quiera mandar la encuesta al alumnado, solicitará al servidor hacerlo.
 
 * `RF.O.07`: Gestionar consulta. El organizador podrá realizar consultas parametrizables (según alumnos, fechas…). Podrá realizar diferentes tipos de listados (alumnos que han asistido a un determinado evento, listar todos los eventos a los que ha asistido un determinado alumno, eventos que ha organizado, media de asistentes a un determinado evento, consultar la falta de asistencias de un determinado alumno a los diferentes tipos de eventos y consultar el grado de satisfacción de los asistentes con un determinado evento).
 
-* `RF.S.07`: Devolver/retornar resultados consultas.  
+* `RF.S.06`: Devolver/retornar resultados consultas.  
 
 ##### Mapeado O:
 
@@ -94,11 +92,11 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.GE.01`: Asignar persona a curso. El gestor del evento podrá asignar a alumnos y profesores a un determinado curso.
 
-* `RF.S.08`: Asignar persona a curso. El servidor asignará a los alumnos y profesores solicitados por el gestor.
+* `RF.S.07`: Asignar persona a curso. El servidor asignará a los alumnos y profesores solicitados por el gestor.
 
 * `RF.GE.02`: Solicitar informes. El gestor podrá solicitar informes al sistema de una determinada actividad (organizativa, asistencial o encuesta de calidad).
 
-* `RF.S.09`: Generar informes de los distintos tipos. El sistema generará el tipo de informe que haya solicitado el gestor.  
+* `RF.S.08`: Generar informes de los distintos tipos. El sistema generará el tipo de informe que haya solicitado el gestor.  
 
 ##### Mapeado GE:
 | RF#     | CDU   | Prioridad | Iteración | Definición              |
@@ -111,22 +109,21 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.AE.01`: Gestionar calendario eventos (añadir, borrar). Los asistentes podrán gestionar su calendario de eventos: consultándolos, añadiendo eventos o borrando eventos existentes.
 
-* `RF.S.10`: Actualizar calendario personal y alarmas. El sistema deberá actualizar el calendario personal cuando el asistente desee hacerlo y crear las alarmas correspondientes.
+* `RF.S.09`: Actualizar calendario personal y alarmas. El sistema deberá actualizar el calendario personal cuando el asistente desee hacerlo y crear las alarmas correspondientes.
 
 * `RF.AE.02`: Consultar eventos disponibles (considerar supuesto: según la agenda/calendario).
 
-* `RF.S.16`: Devolver consulta de eventos disponibles de la petición del asistente de eventos
+* `RF.S.15`: Devolver consulta de eventos disponibles de la petición del asistente de eventos
 
 * `RF.AE.03`: Solicitar certificado de asistencia. El asistente podrá solicitar su certificado de asistencia.
 
-* `RF.AE.04`: Confirmación de llegada del certificado. Una vez el asistente haya recibido su certificado, este deberá poder confirmar su correcta llegada.
-* `RF.AE.05`: Confirmación de asistencia (QR, Bluetooth, Número). El asistente podrá confirmar su asistencia a través de un QR generado por el servidor, conectarse a través del bluetooth o confirmando un número.
+* `RF.AE.04`: Confirmación de asistencia (QR, Bluetooth, Número). El asistente podrá confirmar su asistencia a través de un QR generado por el servidor, conectarse a través del bluetooth o confirmando un número.
 
-* `RF.S.11`: Confirmación de la llegada correcta del certificado. El sistema confirmará de vuelta, cerrando así el proceso de solicitud del certificado de asistencia.
+* `RF.S.10`: Confirmación de la llegada correcta del certificado. El sistema confirmará de vuelta, cerrando así el proceso de solicitud del certificado de asistencia.
 
-* `RF.S.12`: Generación de código QR. El sistema generará un código QR para que el usuario pueda confirmar la asistencia.
+* `RF.S.11`: Generación de código QR. El sistema generará un código QR para que el usuario pueda confirmar la asistencia.
 
-* `RF.S.13`: Registrar asistencia de usuarios. El sistema registrará a los asistentes que hayan confirmado su asistencia a través de QR, Bluetooth o confirmando un número.
+* `RF.S.12`: Registrar asistencia de usuarios. El sistema registrará a los asistentes que hayan confirmado su asistencia a través de QR, Bluetooth o confirmando un número.
 
 ##### Mapeado AE:
 
@@ -135,8 +132,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | RF.AE.01| CDU11 |     5     |      11     | Gestionar calendario eventos            |
 | RF.AE.02| CDU12 |     5      |      12     | Consultar eventos disponibles            |
 | RF.AE.03| CDU13 |    5      |     7     | Solicitar certificados de asistencia    |
-| RF.AE.04| CDU13 |     5      |     7      | Confirmación de llegada del certificado |
-| RF.AE.05| CDU14 |      4     |      6     | Confirmación de asistencia (QR, num, bluetooth) |   
+| RF.AE.04| CDU14 |      4     |      6     | Confirmación de asistencia (QR, num, bluetooth) |   
 
 
 
@@ -146,20 +142,19 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 |---------|-------|-----------|-----------|----------------------------------------------|
 | RF.S.01 | CDU2  |    1      |     1      | [Autenticar](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-todos-los-usuarios)                                    |
 | RF.S.02 | CDU15 |     4     |     5      | [Generar certificado firmado ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
-| RF.S.03 | CDU16 |     5    |      7    | [Enviar certificado a alumno ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
-| RF.S.04 | CDU16 |     5     |      7     | [Almacenar certificado ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                         |
-| RF.S.05 | CDU17 |     5     |     8      | [Generar encuesta ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                             |
-| RF.S.06 | CDU18 |     6      |    13       | [Gestionar encuesta  ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                          |
-| RF.S.07 | CDU19 |      5     |    9       | [Devolver resultado consultas](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
-| RF.S.08 | CDU20 |      3     |    4       | [Asignar persona a curso](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-gestores-de-evento-y-los-de-sistema-que-sean-necesarios)                       |
-| RF.S.09 | CDU21 |     5      |     10      | [Generar informes  ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-gestores-de-evento-y-los-de-sistema-que-sean-necesarios)                            |
-| RF.S.10 | CDU22 |     5     |     11     | [Actualizar calendario personal](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-asistentes-de-evento-y-los-de-sistema-que-sean-necesarios)                |
-| RF.S.11 | CDU16 |     5      |     7      | [Confirmación de llegada correcta (ACK) ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-asistentes-de-evento-y-los-de-sistema-que-sean-necesarios)      |
-| RF.S.12 | CDU23 |     4    |      6     | Generar código QR                             |
-| RF.S.13 | CDU24 |     4     |      6     | Registrar asistencia de usuarios             |
-| RF.S.14 | CDU25  | 2 | 2 | Abrir evento |
-| RF.S.15 | CDU26 | 3 | 3 | Gestionar evento|
-| RF.S.16 | CDU27 | 5 | 12 | Consultar eventos disponibles |
+| RF.S.03 | CDU16 |     5    |      7    | [Enviar certificado a alumno ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0--UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                         |
+| RF.S.04 | CDU17 |     5     |     8      | [Generar encuesta ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                             |
+| RF.S.05 | CDU18 |     6      |    13       | [Gestionar encuesta  ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                          |
+| RF.S.06 | CDU19 |      5     |    9       | [Devolver resultado consultas](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-organizadores-de-evento-y-los-de-sistema-que-sean-necesarios)                  |
+| RF.S.07 | CDU20 |      3     |    4       | [Asignar persona a curso](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-gestores-de-evento-y-los-de-sistema-que-sean-necesarios)                       |
+| RF.S.08 | CDU21 |     5      |     10      | [Generar informes  ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-gestores-de-evento-y-los-de-sistema-que-sean-necesarios)                            |
+| RF.S.09 | CDU22 |     5     |     11     | [Actualizar calendario personal](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-asistentes-de-evento-y-los-de-sistema-que-sean-necesarios)                |
+| RF.S.10 | CDU16 |     5      |     7      | [Confirmación de llegada correcta (ACK) ](https://github.com/JorgeArroyo33/ISO2-2023-B04/wiki/Iteraci%C3%B3n-0-UDP#requisitos-funcionales-de-los-asistentes-de-evento-y-los-de-sistema-que-sean-necesarios)      |
+| RF.S.11 | CDU23 |     4    |      6     | Generar código QR                             |
+| RF.S.12 | CDU24 |     4     |      6     | Registrar asistencia de usuarios             |
+| RF.S.13 | CDU25  | 2 | 2 | Abrir evento |
+| RF.S.14 | CDU26 | 3 | 3 | Gestionar evento|
+| RF.S.15 | CDU27 | 5 | 12 | Consultar eventos disponibles |
 
 #### Mapeado de los casos de uso (CDU) en grupos funcionales (GF):  
 
@@ -197,18 +192,18 @@ Para la estimación de tiempo nos hemos basado en experiencias de proyectos ante
 | Iteración  | GF    | Rf             | CDU             |  Definición                       | Requisitos | Análisis | Diseño | Implementación | Pruebas |
 |------------|-------|------------------|---------------|-----------------------------------|------------|----------|--------|----------------|---------|
 | It1        |GF1    | RF.U.01  RF.S.01 | CD1 CD2       | Login y autenticar                |     3      |    5     |   6    |         14      |    5    |
-| It2        |GF11   | RF.O.02 RF.S.14        | CD4 CD25             | Abrir evento                      |     2      |    4     |   5    |       11        |    4    |
-| It3        |GF12   | RF.O.01 RF.S.15     | CD3 CD26       | Gestionar eventos                      |     4      |    5     |   7    |       16        |    6    |
-| It4        |GF6    | RF.GE.01 RF.S08 | CD9 CD20       | Asignar persona curso             |     3      |    4     |   5    |       10        |    4    |
+| It2        |GF11   | RF.O.02 RF.S.13        | CD4 CD25             | Abrir evento                      |     2      |    4     |   5    |       11        |    4    |
+| It3        |GF12   | RF.O.01 RF.S.14     | CD3 CD26       | Gestionar eventos                      |     4      |    5     |   7    |       16        |    6    |
+| It4        |GF6    | RF.GE.01 RF.S.07 | CD9 CD20       | Asignar persona curso             |     3      |    4     |   5    |       10        |    4    |
 | It5       |GF2    | RF.O.03,RF.O.04 RF.S.02| CD5 CD15    | Solicitar y firmar certificados|     3      |   5     |   6    |       13        |    5    |
-| It6        |GF10   | RF.AE.05 RF.S.12 RF.S.13 | CD14 CD23 CD24 | Confirmación asistencia |     3      |    5     |   6    |       14        |    5    |
-| It7        |GF9    | RF.AE.03,RF.AE.04 RF.S.03 RF.S.04 RF.S.11| CD13 CD16 | Solicitar certificado asistencia (ACK)|  3  |    4  |   5    |       11   |    4    |
-| It8        |GF3    | RF.O.05 RF.S.05     | CD6  CD17    |Encuesta calidad                 |     2      |    4     |   5    |       10        |    4    |
-| It9        |GF5    | RF.O.07 RF.S.07    | CD8 CD19           | Gestionar Consulta       |     4      |    5     |   7    |       18        |    6    |
-| It10       |GF7    | RF.GE.02 RF.S.09| CD10  CD21    | informes                           |     3      |    4     |   5    |       12        |    4    |
-| It11       |GF8    | RF.AE.01  RF.S.10 | CD11  CD22   | Gestionar calendario eventos      |     4      |    5     |   6    |       16        |    5    |
-| It12       |GF13       | RF.AE.02 RF.S.16      | CD12  CDU27     | Consultar eventos disponibles          |     2      |    4     |   5    |       10        |    3    |
-| It13       |GF4    | RF.O.06 RF.S06     | CD7 CD18 | Gestionar encuesta calidad           |     4      |    5     |   7    |       16        |    5    |
+| It6        |GF10   | RF.AE.04 RF.S.11 RF.S.12 | CD14 CD23 CD24 | Confirmación asistencia |     3      |    5     |   6    |       14        |    5    |
+| It7        |GF9    | RF.AE.03, RF.S.03 RF.S.10| CD13 CD16 | Solicitar certificado asistencia (ACK)|  3  |    4  |   5    |       11   |    4    |
+| It8        |GF3    | RF.O.05 RF.S.04     | CD6  CD17    |Encuesta calidad                 |     2      |    4     |   5    |       10        |    4    |
+| It9        |GF5    | RF.O.07 RF.S.06    | CD8 CD19           | Gestionar Consulta       |     4      |    5     |   7    |       18        |    6    |
+| It10       |GF7    | RF.GE.02 RF.S.08| CD10  CD21    | informes                           |     3      |    4     |   5    |       12        |    4    |
+| It11       |GF8    | RF.AE.01  RF.S.09 | CD11  CD22   | Gestionar calendario eventos      |     4      |    5     |   6    |       16        |    5    |
+| It12       |GF13       | RF.AE.02 RF.S.15      | CD12  CDU27     | Consultar eventos disponibles          |     2      |    4     |   5    |       10        |    3    |
+| It13       |GF4    | RF.O.06 RF.S.05     | CD7 CD18 | Gestionar encuesta calidad           |     4      |    5     |   7    |       16        |    5    |
 
 
 Los repartos de tareas a partir de los recursos disponibles es el siguiente:
