@@ -28,4 +28,9 @@ Para la parte de diseño hemos realizado la parte estática de un modelo de dise
 # 4. IMPLEMENTACIÓN
 Dado que el desarrollo de los diagramas se hicieron de forma errónea, la implementación se vio afectada ya que arrastró este fallo, con lo que a la hora de subir el respectivo código, en vez de subirlo al proyecto Maven asociado a las ramas de Servidor y Gestor, se subió en un único proyecto y de forma manual en vez de hacerlo directamente desde Eclipse, ya que al estar las dos partes en el mismo proyecto Maven, cuando sincronizábamos la parte del servidor, no nos dejaba sincronizar la del gestor y viceversa.
 
-Una vez descubierto este fallo, a partir de las siguientes iteraciones (No la 2 y la 3, ya que en estas tambien se ha arrastrado este fallo), se va a realizar la implementación de manera correcta.
+Una vez descubierto este fallo, a partir de las siguientes iteraciones (No la 2 y la 3, ya que en estas también se ha arrastrado este fallo), se va a realizar la implementación de manera correcta.
+
+## Aclaración a día 16/12/2023
+Debido a fallos que nos estaban surgiendo con el GitHub y el Eclipse en conjunto (Sincronizar ramas, proyectos, módulos, etc) nos vimos en la obligación de borrar todo los referente al lado del servidor y volver a re subirlo para que se nos solucionasen esos fallos. Una vez hecho, los fallos quedaron solucionados y pudimos trabajar de forma correcta. 
+
+Esto se realizó en la rama Servidor y en todo su contenido que había subido en la iteraciones 1, 2, 3, 4 y 5
