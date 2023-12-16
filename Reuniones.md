@@ -105,3 +105,5 @@ Además, a nivel de ramas, se podría hacer de la siguiente forma:
 - Al acabar la iteración, se hará merge de la rama de funcionalidad a la de componente y, posteriormente, se hará otro merge de la rama de componente a la del sistema.
 
 Aclarado este punto, decir que la reunión duro 1 hora y asistieron todos los componentes del grupo.
+
+Todos estos cambios nos hizo rehacer todo lo relacionado con la implementación, lo que hemos hecho es a la hora de separar los sistemas, en el lado del servidor podemos ver como cambiamos la forma de implementar lo cual queda explicado en este [comit](https://github.com/JorgeArroyo33/ISO2-2023-B04/commit/cb3ca146b3e4e3c553d09d0661e964adfb3136d2)  
