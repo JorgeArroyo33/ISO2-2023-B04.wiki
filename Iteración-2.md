@@ -51,3 +51,7 @@ Dado que el desarrollo de los diagramas se hicieron de forma errónea, la implem
 
 Una vez descubierto este fallo, a partir de las siguientes iteraciones (No la 3, ya que en esta tambien se ha arrastrado este fallo), se va a realizar la implementación de manera correcta.
 
+## Aclaración
+Debido a fallos que nos estaban surgiendo con el GitHub y el Eclipse en conjunto (Sincronizar ramas, proyectos, módulos, etc) nos vimos en la obligación de borrar todo los referente al lado del servidor y volver a re subirlo para que se nos solucionasen esos fallos. Una vez hecho, los fallos quedaron solucionados y pudimos trabajar de forma correcta. 
+
+Esto se realizó en la rama Servidor y en todo su contenido que había subido en la iteraciones 1, 2, 3, 4 y 5
