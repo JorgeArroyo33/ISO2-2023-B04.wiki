@@ -33,3 +33,10 @@ El diagrama realizado para el sistema del gestor de eventos es el siguiente:
 
 ![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/4fb99b30-5490-4731-8be3-b8311106cfed)
 
+# 4. IMPLEMENTCIÓN
+Se realizó la implementación del lado del servidor y del gestor de forma correcta subiendo el contenido de las tres capas a sus ramas correspondientes y haciendo los posteriores Pull Requets y Merge necesarios.
+
+## Aclaración a día 16/12/2023
+Debido a fallos que nos estaban surgiendo con el GitHub y el Eclipse en conjunto (Sincronizar ramas, proyectos, módulos, etc) nos vimos en la obligación de borrar todo los referente al lado del servidor y volver a re subirlo para que se nos solucionasen esos fallos. Una vez hecho, los fallos quedaron solucionados y pudimos trabajar de forma correcta. 
+
+Esto se realizó en la rama Servidor y en todo su contenido que había subido en la iteraciones 1, 2, 3, 4 y 5
