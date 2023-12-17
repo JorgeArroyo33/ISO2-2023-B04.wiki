@@ -34,6 +34,20 @@ Hemos realizado un diagrama de clases de análisis para el asistente y otro para
 
 ![enviarCertAsist](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/af4d9a2a-6f4f-448a-8982-c4648a0f7ea4)
 
+# 3. DISEÑO 
+Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba.
+
+Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas implicados de la funcionalidad de Solicitar certificado asistencia (ACK).
+
+El diagrama realizado para el sistema de los asistentes de eventos es el siguiente:
+
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/148860538/56a8ce9d-ed0c-459d-883d-57c88e5a618a)
+
+Y para el servidor:
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/148860538/e9f2a060-b69e-4671-b276-6f16df1976fb)
+
+
+
 
 
 
