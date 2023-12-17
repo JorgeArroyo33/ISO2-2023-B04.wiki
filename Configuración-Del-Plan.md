@@ -31,22 +31,65 @@ La rama `main` será la rama principal y base del proyecto. En ella, se encontra
 
 ## Ramas de servidor
 En esta rama vamos a subir todo el código que tenga relacion con el sistema del servidor, el cual trabaja por asi decirlo de forma independientes con los otros tres sistemas que tenemos presentes en el proyecto.
+A su vez, dentro de esta rama vamos a tener mas subramas que salen de esta.
 
-## Rama de usuarios
+### Rama Server_Autenticar
+Esta rama va a servir para implementar las funcionalidades en el lado del servidor correspondiente con la iteración 1.
 
-Esta en la rama de la cual van a salir las tres ramas siguientes, ya que al tener varios tipos de usuario, simplificamos bastante el trabajo si tenemos una rama general de los tres usuarios y vamos abriendo subramas para cada uno de ellos, para asi poder diferenciar elementos comunes e independientes de cada uno de ellos.
+### Rama Server_Eventos
+Esta rama va a a estar abierta desde la iteracion 2 hasta la 12, pero solo vamos a implementar funcionalidades en las iteraciones 2, 3, 9 y 12, y se va a implementar **abrir_evento_server**, **gestionar_eventos_server**, **gestionar_consulta_server** y **consultar_eventos_disponibles_server**.
+
+### Rama Server_Cursos
+Esta rama solo va a estar abierta en una iteracion, que es en la 4, en la que se va a implementar la funcionalidad de **asigar_persona_curso_server**.
+
+### Rama Server_Asistencia
+Esta rama va a estar abierta desde la iteracion 5 hasta la 7, y va a incluir las funcionalidades de **solicitar_y_firmar_certificado_server**, **confirmacion_asistencia_server** y **solicitar_certificado_asistencia_server**.
+
+### Rama Server_Encuentas_Calida
+Esta rama ya va a estar abierta desde la iteracion 8 hasta el final, que seria la iteracion 13. Vamos a implementar las funcionalidades de **encuesta_de_calidad_server** y **generar_encuesta_de_calidad_server**.
+
+### Rama Server_Informes
+Esta rama solo va a estar abierta en una iteracion y es en la 10, que va a implementar las funcionalidad de **informes_server**.
+
+### Rama Server_Calendario
+Por último vamos a tener esta rama que va a estar en la iteracion 11 y va a implementar la funcionalidad de **gestionar_calendario_eventos_server**
+
 
 ## Rama de gestor de eventos
 
-Rama que se correspondes con el usuario que gestiona los eventos, en esta rama encontraremos el código correspondiente con las funcionalidades que tiene este tipo de usuario
+Rama que se correspondes con el usuario que gestiona los eventos, en esta rama encontraremos el código correspondiente con las funcionalidades que tiene este tipo de usuario. Para poder implementar las diferentes funcionalidades vamos a ir abriendo subramas a partir de esta.
+
+### Rama Gestor_Cursos
+Esta rama se va a abrir en la iteración 4, y se va a cerrar también en esta misma iteracion. Aquí vamos a implementar la funcionalidad de **asignar_persona_curso_gestor**.
+
+### Rama Gestor_Informes
+Esta rama se va a abrir en la iteración 10 y se va a cerrar en esta misma iteracion. Vamos a implementar la funcionalidad de **informes_gestor**.
 
 ## Rama de organizador de eventos
 
-Esta es otra de las subramas de la rama *usuarios*, en la cual vamos a encontrar funcionalidades que son propias de este tipo de usuario pero que ninguno de los otros dos tipos posee.
+Esta es otra de las subramas de la rama *usuarios*, en la cual vamos a encontrar funcionalidades que son propias de este tipo de usuario pero que ninguno de los otros dos tipos posee. Las funcionalidades se iran implementando en subramas que salen de esta.
 
-## Rama de asiste a eventos
+### Rama Organizador_Eventos
+Esta rama se abrirá en la iteración 2 y se cerrará en la 9. Implementará las funcionalidades de **abrir_evento_organizador**, **gestionar_eventos_organizador** y **gestionar_consulta_organizador**.
 
-En esta ultima subrama, vamos a introducir los módulos correspondientes con el usuario que tiene el rol de asistente a eventos, que son módulos independientes de los que encontraremos en las ramas anteriores.
+### Rama Organizador_Certificado_Asistencia
+Esta rama va a ser abierta en la iteración 5 y será cerrada en esta misma iteración. Va a implementar la funcionalidad **solicitar_y_firmar_certificado_organizador**.
+
+### Rama Organizador_Encuestas_Calidad
+Esta rama la vamos a abrir en la iteración 8 y se va a cerrar en la 13. Va a contener las funcionalidades de **encuesta_calidad_organizador** y **gestionar_encuesta_calidad_organizador**. 
+
+## Rama de asistente a eventos
+
+En esta ultima subrama, vamos a introducir los módulos correspondientes con el usuario que tiene el rol de asistente a eventos, que son módulos independientes de los que encontraremos en las ramas anteriores. Dichos módulos estarán en subramas que van a salir de esta.
+
+### Rama Asistente_Asistencia
+Esta rama la vamos a abrir en la iteración 6 y la vamos a cerrar en la 7. Va a contener las funcionalidades de **confirmacion_asistencia_asistente** y **solicitar_certificado_asistencia_asistente**.
+
+### Rama Asistente_Calendario
+Esta rama se va a abrir en la iteracción 11 y se va a cerrar en esta misma iteracción. Contendra las funcionalidades de **gestionar_calendario_eventos_asistente**.
+
+### Rama Asistente_Eventos
+Esta rama se va a abrir en la iteracion 12 y se va a cerrar en esta misma iteracción. Aquí vamos a implementar la funcionalidad de **consultar_eventos_disponibles_asistente**. 
 
 ## Rama *documentacion*
 
