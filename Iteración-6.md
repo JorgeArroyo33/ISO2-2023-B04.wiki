@@ -29,6 +29,16 @@ Hemos realizado un diagrama de clases de análisis para el asistente y otro para
 >[!NOTE]  
 > Hemos juntado los CDU23 y CDU24 en el diagrama porque el servidor genera métodos para que los asistentes puedan registrarse y también crea un evento para recoger las asistencias registradas.
 
+#3. DISEÑO
+Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba.
+
+Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas implicados de la funcionalidad de Confirmación asistencia.
+
+El diagrama realizado para el sistema de los asistentes de eventos es el siguiente:
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/148860538/0d7933ad-7cfe-4667-82e4-8543e7942f85)
+
+Y para el servidor:
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/148860538/815fc17f-6c7d-4216-9a4e-b6fd215cc6d7)
 
 
 # 4. IMPLEMENTACIÓN
