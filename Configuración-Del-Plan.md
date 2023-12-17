@@ -31,7 +31,7 @@ La rama `main` será la rama principal y base del proyecto. En ella, se encontra
 
 ## Ramas de servidor
 En esta rama vamos a subir todo el código que tenga relacion con el sistema del servidor, el cual trabaja por asi decirlo de forma independientes con los otros tres sistemas que tenemos presentes en el proyecto.
-A su vez, dentro de esta rama vamos a tener mas subramas que salen de esta.
+A su vez, dentro de esta rama vamos a tener mas subramas que salen de esta, las cuales cada una de ellas será un componente.
 
 ### Rama Server_Autenticar
 Esta rama va a servir para implementar las funcionalidades en el lado del servidor correspondiente con la iteración 1.
@@ -57,7 +57,7 @@ Por último vamos a tener esta rama que va a estar en la iteracion 11 y va a imp
 
 ## Rama de gestor de eventos
 
-Rama que se correspondes con el usuario que gestiona los eventos, en esta rama encontraremos el código correspondiente con las funcionalidades que tiene este tipo de usuario. Para poder implementar las diferentes funcionalidades vamos a ir abriendo subramas a partir de esta.
+Rama que se correspondes con el usuario que gestiona los eventos, en esta rama encontraremos el código correspondiente con las funcionalidades que tiene este tipo de usuario. Para poder implementar las diferentes funcionalidades vamos a ir abriendo subramas a partir de esta, las cuales cada una de ellas será un componente.
 
 ### Rama Gestor_Cursos
 Esta rama se va a abrir en la iteración 4, y se va a cerrar también en esta misma iteracion. Aquí vamos a implementar la funcionalidad de **asignar_persona_curso_gestor**.
@@ -67,7 +67,7 @@ Esta rama se va a abrir en la iteración 10 y se va a cerrar en esta misma itera
 
 ## Rama de organizador de eventos
 
-Esta es otra de las subramas de la rama *usuarios*, en la cual vamos a encontrar funcionalidades que son propias de este tipo de usuario pero que ninguno de los otros dos tipos posee. Las funcionalidades se iran implementando en subramas que salen de esta.
+Esta es otra de las subramas de la rama *usuarios*, en la cual vamos a encontrar funcionalidades que son propias de este tipo de usuario pero que ninguno de los otros dos tipos posee. Las funcionalidades se iran implementando en subramas que salen de esta, las cuales cada una de ellas será un componente.
 
 ### Rama Organizador_Eventos
 Esta rama se abrirá en la iteración 2 y se cerrará en la 9. Implementará las funcionalidades de **abrir_evento_organizador**, **gestionar_eventos_organizador** y **gestionar_consulta_organizador**.
@@ -80,7 +80,7 @@ Esta rama la vamos a abrir en la iteración 8 y se va a cerrar en la 13. Va a co
 
 ## Rama de asistente a eventos
 
-En esta ultima subrama, vamos a introducir los módulos correspondientes con el usuario que tiene el rol de asistente a eventos, que son módulos independientes de los que encontraremos en las ramas anteriores. Dichos módulos estarán en subramas que van a salir de esta.
+En esta ultima subrama, vamos a introducir los módulos correspondientes con el usuario que tiene el rol de asistente a eventos, que son módulos independientes de los que encontraremos en las ramas anteriores. Dichos módulos estarán en subramas que van a salir de esta, es decir, cada módulo sera una rama que sale de esta misma.
 
 ### Rama Asistente_Asistencia
 Esta rama la vamos a abrir en la iteración 6 y la vamos a cerrar en la 7. Va a contener las funcionalidades de **confirmacion_asistencia_asistente** y **solicitar_certificado_asistencia_asistente**.
