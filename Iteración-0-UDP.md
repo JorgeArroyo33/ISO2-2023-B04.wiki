@@ -63,7 +63,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.S.03`: Enviar certificado al alumno por correo electrónico. Una vez generado el documento firmado, y el asistente haya solicitado el certificado se se le enviará al alumno vía mail.
 
-* `RF.O.05`: Solicitar encuesta de calidad al servidor. Se le dará la opción al organizador de solicitar encuestas de calidad que se les enviarán a los asistentes para recibir feedback sobre su evento.
+* `RF.O.05`: Solicitar encuesta de calidad al servidor. Se le dará la opción al organizador de solicitar encuestas de calidad que se les enviarán a los asistentes para recibir feedback sobre su evento. (Supuesto: se enviará a los alumnos vía mail).
 
 * `RF.S.04`: Generar encuesta de calidad y lanzarla. El servidor generará la encuesta y se la enviará al organizador.
 
