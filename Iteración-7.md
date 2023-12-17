@@ -43,7 +43,9 @@ El diagrama realizado para el sistema de los asistentes de eventos es el siguien
 
 ![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/148860538/56a8ce9d-ed0c-459d-883d-57c88e5a618a)
 
+
 Y para el servidor:
+
 ![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/148860538/e9f2a060-b69e-4671-b276-6f16df1976fb)
 
 
