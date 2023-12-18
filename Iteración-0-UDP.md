@@ -49,11 +49,11 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.O.01`: Gestionar evento. Permite a los organizadores añadir, editar, borrar y mostrar información sobre los horarios de sus eventos.
 
-* `RF.S.15`: Gestionar evento. El servidor gestionará el evento como respuesta a las peticiones del organizador desde su propio sistema.
+* `RF.S.14`: Gestionar evento. El servidor gestionará el evento como respuesta a las peticiones del organizador desde su propio sistema.
 
 * `RF.O.02`: Abrir evento. Permite a los organizadores abrir un evento (se les dará la posibilidad de hacerlo presencial u online). En caso de ser un evento presencial, se dará la opción de geolocalizarlo y se permitirá abrir una conexión Bluetooth para realizar el registro. Por el contrario, si es online, se generará un código QR que se comunicará a los alumnos.
 
-* `RF.S.14`: Abrir evento. El servidor abrirá el evento como respuesta a la petición del organizador.
+* `RF.S.13`: Abrir evento. El servidor abrirá el evento como respuesta a la petición del organizador.
 
 * `RF.O.03`: Solicitar generación de certificados al servidor. Se solicitará al sistema la creación de los certificados de asistencia de los alumnos.
 
