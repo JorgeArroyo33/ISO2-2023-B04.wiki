@@ -61,7 +61,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.S.02`: Generar el certificado firmado. El sistema generará el certificado ya firmado  por el organizador.
 
-* `RF.S.03`: Enviar certificado al alumno por correo electrónico. Una vez generado el documento firmado, y el asistente haya solicitado el certificado se se le enviará al alumno vía mail.
+* `RF.S.03`: Enviar certificado al alumno por correo electrónico. Una vez generado el documento firmado y el asistente haya solicitado el certificado, se se le enviará al alumno vía mail.
 
 * `RF.O.05`: Solicitar encuesta de calidad al servidor. Se le dará la opción al organizador de solicitar encuestas de calidad que se les enviarán a los asistentes para recibir feedback sobre su evento. (Supuesto: se enviará a los alumnos vía mail).
 
@@ -73,7 +73,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.O.07`: Gestionar consulta. El organizador podrá realizar consultas parametrizables (según alumnos, fechas…). Podrá realizar diferentes tipos de listados (alumnos que han asistido a un determinado evento, listar todos los eventos a los que ha asistido un determinado alumno, eventos que ha organizado, media de asistentes a un determinado evento, consultar la falta de asistencias de un determinado alumno a los diferentes tipos de eventos y consultar el grado de satisfacción de los asistentes con un determinado evento).
 
-* `RF.S.06`: Devolver/retornar resultados consultas.  
+* `RF.S.06`: Devolver/retornar los resultados de las consultas.  
 
 ##### Mapeado O:
 
@@ -125,6 +125,16 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.S.12`: Registrar asistencia de usuarios. El sistema registrará a los asistentes que hayan confirmado su asistencia a través de QR, Bluetooth o confirmando un número.
 
+* `RF.AE.05`: Valorar un determinado evento. Tras recibir por correo la encuesta de calidad emitida por el organizador, el asistente podrá realizar esta encuesta.
+
+* `RF.AE.06`: Gestionar consulta asistente. El asistente podrá realizar distintos tipos de consultas parametrizables sobre la asistencia o disponibilidad
+de los diferentes tipos de evento, evento, o rango de fechas. 
+
+* `RF.AE.07`: Solicitar y recoger certificados de asistencia a los diferentes tipos de eventos. El asistente tendrá la opción de solicitar un certificado por un conjunto de eventos docentes (por ejemplo, certificado de asistencia a clases).
+
+*`RF.S.16`: Devolver certificado
+
+
 ##### Mapeado AE:
 
 | RF#     | CDU   | Prioridad | Iteración | Definición                              |
@@ -132,7 +142,10 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | RF.AE.01| CDU11 |     5     |      11     | Gestionar calendario eventos            |
 | RF.AE.02| CDU12 |     5      |      12     | Consultar eventos disponibles            |
 | RF.AE.03| CDU13 |    5      |     7     | Solicitar certificados de asistencia    |
-| RF.AE.04| CDU14 |      4     |      6     | Confirmación de asistencia (QR, num, bluetooth) |   
+| RF.AE.04| CDU14 |      4     |      6     | Confirmación de asistencia (QR, num, bluetooth) |  
+| RF.AE.05| CDU28 |     7      |      14     | Valorar un determinado evento            |
+| RF.AE.06| CDU29 |    7      |     15     | Gestionar consulta    |
+| RF.AE.07| CDU30 |      7     |      16     | Solicitar y recoger certificados de asistencia a los diferentes tipos de eventos |  
 
 
 
@@ -155,6 +168,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | RF.S.13 | CDU25  | 2 | 2 | Abrir evento |
 | RF.S.14 | CDU26 | 3 | 3 | Gestionar evento|
 | RF.S.15 | CDU27 | 5 | 12 | Consultar eventos disponibles |
+| RF.S.16 | CDU31 | 7 | 16 | Devolver certificado |
 
 #### Mapeado de los casos de uso (CDU) en grupos funcionales (GF):  
 
@@ -172,7 +186,9 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 | GF10 | CDU23, CDU14, CDU24 | Registro de asistencia           |
 | GF11 | CDU4, CDU25 | Abrir evento |
 | GF12 | CDU3, CDU26 | Gestionar evento |
-| GF13 | CDU12, CDU27 | Consultar eventos disponibles
+| GF13 | CDU12, CDU27 | Consultar eventos disponibles |
+| GF14 | CDU29, CDU19 | Gestionar consulta asistente |
+| GF15 | CDU30, CDU31 | Solicitar y recoger certificados de asistencia a los diferentes tipos de eventos |
 
 
 ##  3. Diagrama de casos de uso
@@ -203,7 +219,8 @@ Para la estimación de tiempo nos hemos basado en experiencias de proyectos ante
 | It10       |GF7    | RF.GE.02 RF.S.08| CD10  CD21    | informes                           |     3      |    4     |   5    |       12        |    4    |
 | It11       |GF8    | RF.AE.01  RF.S.09 | CD11  CD22   | Gestionar calendario eventos      |     4      |    5     |   6    |       16        |    5    |
 | It12       |GF13       | RF.AE.02 RF.S.15      | CD12  CDU27     | Consultar eventos disponibles          |     2      |    4     |   5    |       10        |    3    |
-| It13       |GF4    | RF.O.06 RF.S.05     | CD7 CD18 | Gestionar encuesta calidad           |     4      |    5     |   7    |       16        |    5    |
+| It13       |GF4    | RF.O.06 RF.S.05     | CD7 CD18 | Gestionar encuesta calidad           |     4      |    5     |   7    |       16        |    5    | It15       |GF14    | RF.AE.06 RF.S.06     | CD29 CD19 | Gestionar consulta asistente           |     3      |    4     |   6    |       10        |    4    |
+| It16       |GF15    | RF.AE.07  RF.S.16 | CD30  CD31   | Solicitar y recoger certificados de asistencia a los diferentes tipos de eventos      |     4      |    5     |   6    |       13        |    5    |
 
 
 Los repartos de tareas a partir de los recursos disponibles es el siguiente:
