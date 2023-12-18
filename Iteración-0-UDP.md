@@ -132,7 +132,7 @@ de los diferentes tipos de evento, evento, o rango de fechas.
 
 * `RF.AE.07`: Solicitar y recoger certificados de asistencia a los diferentes tipos de eventos. El asistente tendrá la opción de solicitar un certificado por un conjunto de eventos docentes (por ejemplo, certificado de asistencia a clases).
 
-*`RF.S.16`: Devolver certificado
+* `RF.S.16`: Devolver certificado
 
 
 ##### Mapeado AE:
@@ -219,7 +219,7 @@ Para la estimación de tiempo nos hemos basado en experiencias de proyectos ante
 | It10       |GF7    | RF.GE.02 RF.S.08| CD10  CD21    | informes                           |     3      |    4     |   5    |       12        |    4    |
 | It11       |GF8    | RF.AE.01  RF.S.09 | CD11  CD22   | Gestionar calendario eventos      |     4      |    5     |   6    |       16        |    5    |
 | It12       |GF13       | RF.AE.02 RF.S.15      | CD12  CDU27     | Consultar eventos disponibles          |     2      |    4     |   5    |       10        |    3    |
-| It13       |GF4    | RF.O.06 RF.S.05     | CD7 CD18 | Gestionar encuesta calidad           |     4      |    5     |   7    |       16        |    5    | It15       |GF14    | RF.AE.06 RF.S.06     | CD29 CD19 | Gestionar consulta asistente           |     3      |    4     |   6    |       10        |    4    |
+| It13       |GF4    | RF.O.06 RF.S.05     | CD7 CD18 | Gestionar encuesta calidad           |     4      |    5     |   7    |       16        |    5 |   | It15       |GF14    | RF.AE.06 RF.S.06     | CD29 CD19 | Gestionar consulta asistente           |     3      |    4     |   6    |       10        |    4    |
 | It16       |GF15    | RF.AE.07  RF.S.16 | CD30  CD31   | Solicitar y recoger certificados de asistencia a los diferentes tipos de eventos      |     4      |    5     |   6    |       13        |    5    |
 
 
