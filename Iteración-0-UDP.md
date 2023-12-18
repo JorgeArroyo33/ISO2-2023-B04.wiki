@@ -127,7 +127,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.AE.05`: Valorar un determinado evento. Tras recibir por correo la encuesta de calidad emitida por el organizador, el asistente podrá realizar esta encuesta.
 
-* `RF.S.16`: Almacenar valoración encuesta.
+* `RF.S.16`: Almacenar valoración encuesta. El sistema almacenará las valoraciones emitidas por los asistentes en las encuestas de calidad.
 
 * `RF.AE.06`: Gestionar consulta asistente. El asistente podrá realizar distintos tipos de consultas parametrizables sobre la asistencia o disponibilidad de los diferentes tipos de evento, evento, o rango de fechas. 
 
@@ -135,7 +135,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 * `RF.AE.07`: Solicitar y recoger certificados de asistencia a los diferentes tipos de eventos. El asistente tendrá la opción de solicitar un certificado por un conjunto de eventos docentes (por ejemplo, certificado de asistencia a clases).
 
-* `RF.S.18`: Devolver certificado
+* `RF.S.18`: Devolver certificado. El sistema devolverá los certificados solicitados por los asistentes teniendo en cuenta las restricciones marcadas por el mismo.
 
 
 ##### Mapeado AE:
