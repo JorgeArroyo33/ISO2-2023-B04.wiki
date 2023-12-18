@@ -222,7 +222,6 @@ Para la estimación de tiempo nos hemos basado en experiencias de proyectos ante
 | It13       |GF4    | RF.O.06 RF.S.05     | CD7 CD18 | Gestionar encuesta calidad           |     4      |    5     |   7    |       16        |    5    
 |
 | It15       |GF14    | RF.AE.06  RF.S.06 | CD29  CD19   | Gestionar consulta asistente      |     4      |    5     |   6    |       13        |    5    
-|
 | It16       |GF15    | RF.AE.07  RF.S.16 | CD30  CD31   | Solicitar y recoger certificados de asistencia a los diferentes tipos de eventos      |     4      |    5     |   6    |       13        |    5    |
 
 
