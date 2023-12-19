@@ -35,7 +35,7 @@ Hemos realizado un diagrama de clases de análisis para el asistente y otro para
 ![enviarCertAsist](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/af4d9a2a-6f4f-448a-8982-c4648a0f7ea4)
 
 # 3. DISEÑO 
-Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba.
+Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba. (15 de Diciembre)
 
 Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas implicados de la funcionalidad de Solicitar certificado asistencia (ACK).
 
