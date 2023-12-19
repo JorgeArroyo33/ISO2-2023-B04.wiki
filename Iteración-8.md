@@ -21,3 +21,17 @@ Hemos realizado un diagrama de clases de análisis para el organizador y otro pa
 
 ![AN_generar](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/5b5e9586-5a3c-4af7-91cf-8426e0eb6f4f)
 
+
+# 3. Diseño 
+Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba.
+
+Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas implicados de la funcionalidad de Encuesta calidad.
+
+El diagrama realizado para el sistema de los organizadores de eventos es el siguiente:
+
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/dfe70e9d-6cf0-4e3b-91b5-4a66ee533d64)
+
+Y para el servidor:
+
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/35054d47-370c-4471-b828-44c22cea284c)
+
