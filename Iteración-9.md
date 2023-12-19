@@ -23,8 +23,19 @@ Hemos realizado un diagrama de clases de análisis para el organizador y otro pa
 ![devolverServer](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/7c6d968f-3074-4787-965c-ecb5fd374f5f)
 
 
+# 3. Diseño 
+Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba. (19 de Diciembre)
 
- 
+Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas implicados de la funcionalidad de Gestionar consultas.
+
+El diagrama realizado para el sistema de los organizadores de eventos es el siguiente:
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/b90172ef-9864-43c9-80bb-21f00307355d)
+
+Y para el servidor:
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/1c636a34-e1a7-47e4-a2be-d037cbcb754e)
+
+
+
 
 
 
