@@ -23,7 +23,7 @@ Hemos realizado un diagrama de clases de análisis para el organizador y otro pa
 
 
 # 3. Diseño 
-Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba.
+Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba. (18 de Diciembre)
 
 Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas implicados de la funcionalidad de Encuesta calidad.
 
