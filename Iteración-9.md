@@ -29,10 +29,12 @@ Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba. (19 de Diciembre)
 Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas implicados de la funcionalidad de Gestionar consultas.
 
 El diagrama realizado para el sistema de los organizadores de eventos es el siguiente:
-![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/b90172ef-9864-43c9-80bb-21f00307355d)
+![Gestionar_Consulta_Organizador](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/272250b9-247d-4616-8e4e-f25788a5cbdb)
+
 
 Y para el servidor:
-![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/1c636a34-e1a7-47e4-a2be-d037cbcb754e)
+
+![Gestionar_Consulta_Server](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/becb12eb-e720-4246-8506-511c67a71c69)
 
 
 
