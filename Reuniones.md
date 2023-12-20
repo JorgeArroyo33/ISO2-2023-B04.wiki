@@ -107,3 +107,13 @@ Además, a nivel de ramas, se podría hacer de la siguiente forma:
 Aclarado este punto, decir que la reunión duro 1 hora y asistieron todos los componentes del grupo.
 
 Todos estos cambios nos hizo rehacer todo lo relacionado con la implementación, lo que hemos hecho es a la hora de separar los sistemas, en el lado del servidor podemos ver como cambiamos la forma de implementar lo cual queda explicado en este [comit](https://github.com/JorgeArroyo33/ISO2-2023-B04/commit/cb3ca146b3e4e3c553d09d0661e964adfb3136d2)  
+
+
+# REUNIÓN #7 (07/12/2023)
+
+Con los cambios de la reunión anterior referentes a separar el proyecto en sistemas, tuvimos que modificar las iteraciones anteriores las cuales las habíamos hecho todos los sistemas en un proyecto. La nueve forma de organización consistirá en separar por proyectos cada sistema, estos sistemas o proyectos a la vez tendrán distintos módulos que implementaran la funcionalidad referente a ese módulo. Tu vimos el inconveniente de habernos dado cuenta durante la iteración 6 de la importancia de separar en módulos y proyectos por lo que como he comentado antes tuvimos que modificar ramas y proyectos, esto dio resultado a los siguientes comits lo cuales lo vamos a mostrar en esta parte para que sea mas fácil la evaluación de esta practica:
+
+* [Comit referente al servidor](https://github.com/JorgeArroyo33/ISO2-2023-B04/commit/cb3ca146b3e4e3c553d09d0661e964adfb3136d2) 
+* [Comit referente al organizador](https://github.com/JorgeArroyo33/ISO2-2023-B04/commit/6becf6fb18d685d547484e722b555daef95fface)
+
+Estos cambios nos hizo entender y solucionar problemas que nos habían surgido a la hora de sincronizar proyectos con GitHub desde eclipse o problemas de cambios de ramas ya que al entender la importancia de separar en sistemas no surgieron problemas. Lo único que nos impidió seguir la planificación de iteraciones anteriores a este cambio de mentalidad ya que nos obligo a rehacer esas iteraciones y que la fecha de estas fuera posterior a la acordada en la planificación
