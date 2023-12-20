@@ -9,3 +9,57 @@ aaa
 ### **¿Qué he mejorado como ingeniero de software?**
 
 aaa
+
+# Sergio Cornejo
+
+### **Opinión personal:**
+aaa
+
+### **¿Qué he mejorado como ingeniero de software?**
+
+aaa
+
+# Juan Córdoba
+
+### **Opinión personal:**
+aaa
+
+### **¿Qué he mejorado como ingeniero de software?**
+
+aaa
+
+# Antonio Gómez
+
+### **Opinión personal:**
+aaa
+
+### **¿Qué he mejorado como ingeniero de software?**
+
+aaa
+
+# Alejandro Gijón
+
+### **Opinión personal:**
+aaa
+
+### **¿Qué he mejorado como ingeniero de software?**
+
+aaa
+
+# Alberto Córdoba
+
+### **Opinión personal:**
+aaa
+
+### **¿Qué he mejorado como ingeniero de software?**
+
+aaa
+
+# David Muñoz
+
+### **Opinión personal:**
+aaa
+
+### **¿Qué he mejorado como ingeniero de software?**
+
+aaa
