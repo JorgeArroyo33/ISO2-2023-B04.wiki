@@ -202,8 +202,7 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 ![CDUOE](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/623b4b77-3b83-4607-b8a1-c1ad4b8bbe54)
 ![CDUAE](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/f5d3da15-9ed0-4246-b9a7-d6dfc14d3969)
 ![CDUGE](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/361aef56-13e3-4015-99f1-07723503e934)
-//Falta foto del server
-
+![CDUSERVER](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/1f8fa5fa-8945-48e8-ac64-f586bc232c89)
 
 
 ## 4. Consideraciones importantes
