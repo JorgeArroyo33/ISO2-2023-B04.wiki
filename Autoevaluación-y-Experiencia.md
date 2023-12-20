@@ -4,11 +4,11 @@
 # Jorge Arroyo
 
 ### **Opinión personal:**
-aaa
+En mi opinión este proyecto nos hace tener una pequeña idea de como puede funcionar un proyecto en la vida real, nos hace entender mejor como funcionan las metodologías de desarrollo y como trabajar en equipo para desarrollar software, es interesante ya que te hace pensar que estas haciendo un proyecto real y no una practica como hasta ahora habíamos hecho siempre. 
 
 ### **¿Qué he mejorado como ingeniero de software?**
 
-aaa
+Este proyecto me ha servidor sobre todo para mejorar con el uso de eclipse con GitHub pudiendo usarlo de una forma correcta para el desarrollo de este software, además me he podido introducir tanto en Maven como en JUnit que eran dos tecnologías desconocidas hasta ahora para mi, tambien me ha aportado una idea mas general de como 
 
 # Sergio Cornejo
 
