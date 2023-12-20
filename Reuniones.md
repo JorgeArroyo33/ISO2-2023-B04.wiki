@@ -117,3 +117,16 @@ Con los cambios de la reunión anterior referentes a separar el proyecto en sist
 * [Comit referente al organizador](https://github.com/JorgeArroyo33/ISO2-2023-B04/commit/6becf6fb18d685d547484e722b555daef95fface)
 
 Estos cambios nos hizo entender y solucionar problemas que nos habían surgido a la hora de sincronizar proyectos con GitHub desde eclipse o problemas de cambios de ramas ya que al entender la importancia de separar en sistemas no surgieron problemas. Lo único que nos impidió seguir la planificación de iteraciones anteriores a este cambio de mentalidad ya que nos obligo a rehacer esas iteraciones y que la fecha de estas fuera posterior a la acordada en la planificación.
+
+La reunión duro una hora y acudieron todos los integrantes del grupo.
+
+
+# REUNIÓN #9 (20/12/2023)
+
+En esta reunión hemos decidido quedarnos en la iteración 9 y no implementar mas funcionalidades, solo tenemos que sacar las versiones Alpha y Beta a partir de esta iteracción y probarlas haciendo el apartado de testing correspondiente.
+
+También solucionamos algunos fallos que algunos de los compañeros tenían en cuanto al uso del JUnit en Maven y de la generación de la página que nos indica la cobertura del código.
+
+Por último comentamos algunas cosas que nos faltaban por pulir del proyecto y tomamos las decisiones oportunas para dejar esas "cosas" solventadas.
+
+La reunión duró una hora y acudieron todos los integrantes del grupo.
