@@ -198,9 +198,12 @@ Al final se encontrará el mapeado con los grupos funcionales, que relaciona los
 
 
 ##  3. Diagrama de casos de uso
-![CDUAE](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/e618f642-c1d8-484c-b0ff-d6e23a74ba55)
-![CDUOE](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/391a6be4-6082-4156-b003-b9ba02713cc4)
-![CDUGE](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/118215871/70edf502-1a09-4ea3-b735-99276caa192f)
+
+![CDUOE](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/623b4b77-3b83-4607-b8a1-c1ad4b8bbe54)
+![CDUAE](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/f5d3da15-9ed0-4246-b9a7-d6dfc14d3969)
+![CDUGE](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/146016387/361aef56-13e3-4015-99f1-07723503e934)
+//Falta foto del server
+
 
 
 ## 4. Consideraciones importantes
