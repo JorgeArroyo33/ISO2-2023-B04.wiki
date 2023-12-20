@@ -13,11 +13,16 @@ Este proyecto me ha servidor sobre todo para mejorar con el uso de eclipse con G
 # Sergio Cornejo
 
 ### **Opinión personal:**
-aaa
+Trabajar en equipo para esta práctica proporciona una valiosa experiencia que refleja la realidad del entorno laboral en el ámbito de la tecnología. 
+
+En mi opinión, esta práctica no solo ha mejorado nuestras habilidades técnicas, sino que también ha fortalecido la capacidad de colaboración y comunicación entre los miembros del equipo. La simulación ha permitido entender la importancia de la planificación y la adaptabilidad en un entorno dinámico.
+
+Además, destacaría la importancia de aprender de los posibles desafíos y obstáculos que se presentaron durante la simulación.
 
 ### **¿Qué he mejorado como ingeniero de software?**
+Se ha reforzado mi comprensión de la importancia de una planificación adecuada en el ciclo de vida de un proyecto, y de la importante que es sobre todo dejar bien claro los requisitos que tenemos que cumplir, para que no nos pase como en este proyecto, que sobre la iteracción 6, nos dimos cuenta de que nos faltaban funcionalidades que no habíamos tenido en cuenta, y que implementarlas ahora supondría una descolocación del calendario y de las ramas.
 
-aaa
+Además, trabajar en equipo durante el proyecto ha mejorado mi capacidad para colaborar con los demás compañeros y a comprender también que hay que ser flexible en el tema de los horarios para las reuniones, ya que al ser varios miembros en el grupo, era dificil acordar un dia en el que coincidamos todos los integrantes.
 
 # Juan Córdoba
 
