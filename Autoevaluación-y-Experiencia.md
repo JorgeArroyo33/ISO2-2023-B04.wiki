@@ -8,7 +8,7 @@ En mi opinión este proyecto nos hace tener una pequeña idea de como puede func
 
 ### **¿Qué he mejorado como ingeniero de software?**
 
-Este proyecto me ha servidor sobre todo para mejorar con el uso de eclipse con GitHub pudiendo usarlo de una forma correcta para el desarrollo de este software, además me he podido introducir tanto en Maven como en JUnit que eran dos tecnologías desconocidas hasta ahora para mi, tambien me ha aportado una idea mas general de como 
+Este proyecto me ha servidor sobre todo para mejorar con el uso de eclipse con GitHub pudiendo usarlo de una forma correcta para el desarrollo de este software, además me he podido introducir tanto en Maven como en JUnit que eran dos tecnologías desconocidas hasta ahora para mi, también me ha aportado una idea mas general de como se desarrolla un sistema, la importancia de separar en módulos
 
 # Sergio Cornejo
 
