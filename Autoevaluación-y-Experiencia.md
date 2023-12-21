@@ -8,7 +8,7 @@ En mi opinión este proyecto nos hace tener una pequeña idea de como puede func
 
 ### **¿Qué he mejorado como ingeniero de software?**
 
-Este proyecto me ha servidor sobre todo para mejorar con el uso de eclipse con GitHub pudiendo usarlo de una forma correcta para el desarrollo de este software, además me he podido introducir tanto en Maven como en JUnit que eran dos tecnologías desconocidas hasta ahora para mi, también me ha aportado una idea mas general de como se desarrolla un sistema, la importancia de separar en módulos
+Este proyecto me ha servido sobre todo para mejorar con el uso de eclipse con GitHub pudiendo usarlo de una forma correcta para el desarrollo de este software, además me he podido introducir tanto en Maven como en JUnit que eran dos tecnologías desconocidas hasta ahora para mi, también me ha aportado una idea mas general de como se desarrolla un sistema, la importancia de separar en módulos
 
 # Sergio Cornejo
 
@@ -20,7 +20,7 @@ En mi opinión, esta práctica, además de mejorar nuestras habilidades técnica
 Además, destacaría la importancia de aprender de los posibles desafíos y obstáculos que se presentaron durante la práctica.
 
 ### **¿Qué he mejorado como ingeniero de software?**
-Se ha reforzado mi comprensión de la importancia de una planificación adecuada en el ciclo de vida de un proyecto, y de la importante que es sobre todo dejar bien claro los requisitos que tenemos que cumplir, para que no nos pase como en este proyecto, que sobre la iteracción 6, nos dimos cuenta de que nos faltaban funcionalidades que no habíamos tenido en cuenta, y que implementarlas ahora supondría una descolocación del calendario y de las ramas.
+Se ha reforzado mi comprensión de la importancia de una planificación adecuada en el ciclo de vida de un proyecto, y de la importante que es sobre todo dejar bien claro los requisitos que tenemos que cumplir, para que no nos pase como en este proyecto, que sobre la iteración 6, nos dimos cuenta de que nos faltaban funcionalidades que no habíamos tenido en cuenta, y que implementarlas ahora supondría una descolocación del calendario y de las ramas.
 
 Además, trabajar en equipo durante el proyecto ha mejorado mi capacidad para colaborar con los demás compañeros y a comprender también que hay que ser flexible en el tema de los horarios para las reuniones, ya que al ser varios miembros en el grupo, era difícil acordar un día en el que coincidamos todos los integrantes.
 
@@ -67,8 +67,7 @@ aaa
 # David Muñoz
 
 ### **Opinión personal:**
-aaa
+Mi opinión sobre esta práctica es que nos llevamos buenos valores de comunidad y trabajo en equipo para el futuro laboral. Al principio, cuando se plantea el problema todo es muy abstracto y difícil de imaginar en como avanzar en el proyecto, poco a poco ayudándonos entre todos conseguimos sacar la idea adelante. Me ha gustado la idea de que se nos planteara como un proyecto en la vida real, con un jefe que daba "palos" cuando las cosas no se estaban haciendo bien y valorando también las cosas buenas del proyecto, es una experiencia que no se ve en otras asignaturas.
 
 ### **¿Qué he mejorado como ingeniero de software?**
-
-aaa
+Como ingeniero de software he aprendido la filosofía de desarrollo software, como una buena planificación hace el proyecto más sencillo en el futuro mientras que una mala puede costar mucho esfuerzo y dinero, he mejorado mis habilidades con GitHub que hasta este curso prácticamente ni lo había tocado. Pero sobre todo la capacidad de diseñar la solución un problema complejo en equipo.
