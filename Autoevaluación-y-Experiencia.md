@@ -58,11 +58,11 @@ Siento que he aprendido y mejorado en diversos aspectos. El primero de ellos, co
 # Alberto Córdoba
 
 ### **Opinión personal:**
-aaa
+En mi opinión, me parece que al principio del proyecto todos estamos un poco perdidos en cuanto vimos el enunciado, sobre todo en cuanto a como descomponer perfectamente el trabajo e interpretar perfectamente todas las cosas, aquí nos hemos dado cuenta de la gran importancia que hay que darle a leer el problema y analizarlo perfectamente desde el principio para que las cosas vayan fluyendo de una mejor forma. Aunque hayamos tenido ciertos errores desde el principio del proyecto me ha gustado la forma en la que hemos podido reaccionar como equipo y como entre todos hemos intentado poner un granito y entre todos conseguir que todo saliese lo mejor posible.
 
 ### **¿Qué he mejorado como ingeniero de software?**
 
-aaa
+Pues al hacer este trabajo hemos logrado varias cosas que seguro al inicio del curso, una de las cosas es en el uso de la herramienta Github que si es cierto que la había tocado en ciertas ocasiones pero no sabia todas las amplias funciones que le podemos dar y más teniendo en cuenta que es una herramienta muy importante en nuestro futuro, también me ha ayudado este proyecto en mejorar mis habilidades de colaborar y comunicarse en equipo con gente que no era de mi entorno y el hecho de enfrentarse a problemas y desafíos que van surgiendo y la manera de enfrentarse a ellos para que todo pueda seguir saliendo adelante
 
 # David Muñoz
 
