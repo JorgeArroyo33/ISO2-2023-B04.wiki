@@ -48,11 +48,12 @@ aaa
 # Alejandro Gijón
 
 ### **Opinión personal:**
-aaa
+
+El proceso de realización de estas prácticas definitivamente ha sido un camino arduo, con muchos errores y muchos cambios de planteamiento y/o manera de pensar. Pero justo eso es lo que te hace prosperar como "baby ingeniero software" como diría Ismael. El hecho de equivocarnos tanto y tener que corregir nos enseña que abordar un proyecto no es algo fácil y que se deba hacer a la ligera. Nos ha reflejado mejor que nunca que las metodologías que estudiamos en las clases de teoría son realmente útiles, y que es muy importante asentar bien las bases del proyecto y seguir una buena planificación.
 
 ### **¿Qué he mejorado como ingeniero de software?**
 
-aaa
+Siento que he aprendido y mejorado en diversos aspectos. El primero de ellos, como más o menos comenté en la opinión personal, es la importancia de una buena planificación. He aprendido también que coordinarse con un grupo tan "grande" no es fácil, y más cuando (como es mi caso), nunca había trabajado con ellos antes. Al principio del proyecto me costaba un poco más tomar iniciativa por temas de medio timidez medio miedo a equivocarme frente a un grupo que no conozco, pero a medida que iba pasando el tiempo me iba soltando más y exponía mis opiniones con más decisión. Siento que la próxima vez que me enfrente a una situación similar, seré capaz de ser más decidido desde el principio, con lo cual es un aspecto que he mejorado. Por último, he desarrollado bastante la capacidad de realizar diseños de clases, pues era mi función en las iteraciones.
 
 # Alberto Córdoba
 
