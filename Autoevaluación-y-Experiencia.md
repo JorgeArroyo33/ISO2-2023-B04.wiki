@@ -39,11 +39,18 @@ Siento que he mejorado en algunos aspectos, como el análisis de un problema pud
 # Antonio Gómez
 
 ### **Opinión personal:**
-aaa
+
+El desarrollo del proyecto me ha servido para entender que, aunque la parte técnica es crucial para desarrollar un buen producto, el factor humano, junto a la comunicación y la coordinación entre los miembros del equipos, es esencial. 
+
+Considero que esta experiencia ha sido bastante útil para empezar a encauzarnos en el mundo laboral y comprender su dinámica, ya que, hemos aprendido a utilizar herramientas colaborativas, hemos tenido que, en cierto modo, gestionar el proyecto y también, lidiar con numerosos obstáculos que hemos intentado solventar de la mejor forma posible.
 
 ### **¿Qué he mejorado como ingeniero de software?**
 
-aaa
+Como ingeniero software, además de todos los conocimientos técnicos y de herramientas obtenidos, me ha servido para entender la importancia de la coordinación y de la comunicación entre el equipo. 
+
+Además, me he dado cuenta de que la documentación es esencial, no solo para que las personas ajenas al equipo de trabajo entiendan el proyecto, sino que también, para facilitar el trabajo de los compañeros de equipo y aumentar la eficiencia, y es por ello por lo que, uno de los aprendizajes principales que me llevo es que, aunque haya que "perder" más tiempo documentando y explicando cada una de las decisiones tomadas, al final sirven para agilizar el desarrollo del proyecto.
+
+Por último, creo que este proyecto me ha sido sumamente útil tanto a nivel personal como académico. A pesar de los desafíos y momentos en los que estábamos perdidos, agradezco haberlos tenido, ya que han sido los momentos en los que más he aprendido y me servirán para no cometerlos en el futuro.
 
 # Alejandro Gijón
 
