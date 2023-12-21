@@ -12,7 +12,7 @@ Para documentar la trazabilidad, hemos decidido crear un eje cronológico del pr
 <img width="560" alt="image" src="https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/4385db99-94bc-4a71-93e3-ea56d52538b9">
 
 
-Para probar el eje cronológico pincha [aqui](https://github.com/JorgeArroyo33/ISO2-2023-B04/files/13733802/EjeCronologico_ISO-2023-B04.pptx)
+Para probar el eje cronológico pincha [aqui](https://github.com/JorgeArroyo33/ISO2-2023-B04/files/13733802/EjeCronologico_ISO-2023-B04.pptx) (se debe iniciar la presentación y hacer click en los sistemas que se deseen ver).
 
 
 >[!NOTE]
