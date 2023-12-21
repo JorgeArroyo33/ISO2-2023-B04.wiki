@@ -38,12 +38,14 @@ Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas imp
 El diagrama realizado para el sistema del organizador de eventos es el siguiente: 
 </br>
 
-![Abrir_Evento_Organizador](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/36fce732-db8a-4fb2-bb5a-bd6faeedc53c)
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/148860538/495eef43-9cf0-4820-8884-58bd455042ae)
+
 
 El diagrama realizado para el servidor es el siguiente:
 </br>
 
-![Abrir_Evento_Server](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/114398060/8b0c2b79-300b-4272-a5b5-593c8139469d)
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/148860538/51525fcb-d6ad-43cb-8059-3e84a4972aaa)
+
 
 # 4. IMPLEMENTACIÓN
 
