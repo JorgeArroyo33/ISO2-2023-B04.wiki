@@ -27,11 +27,14 @@ Además, trabajar en equipo durante el proyecto ha mejorado mi capacidad para co
 # Juan Córdoba
 
 ### **Opinión personal:**
-aaa
+
+En mi opinión, tanto de haber podido participar en este proyecto como estudiar esta asignatura, me ha hecho darme cuenta de que estudiar esta carrera no es hacer un programa y ya está, si no saber que antes, durante y después de realizar un proyecto se debe seguir una planificación, y llevar una organización. Cuando trabajemos en empresas seguiremos sus políticas, sus planificaciones y sus metodologías, y tener esas costumbres y conceptos con una buena base es muy importante e indispensable. Gracias a este proyecto me ha hecho sentir que realmente estaba trabajando como si estuviese en una empresa (pero sin cobrar).
 
 ### **¿Qué he mejorado como ingeniero de software?**
 
-aaa
+Siento que he mejorado en algunos aspectos, como el análisis de un problema pudiendo comprender lo que el cliente necesitaba. También en pensar como se podría estructurar un proyecto; aunque me hubiera gustado poder haber trabajado también en el ámbito de la implementación para poder aprender mas sobre maven en eclipse ya que parece una herramienta importante y muy útil para nuestros proyectos y trabajos. 
+
+
 
 # Antonio Gómez
 
