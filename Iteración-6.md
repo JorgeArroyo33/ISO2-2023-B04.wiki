@@ -29,6 +29,7 @@ Hemos realizado un diagrama de clases de análisis para el asistente y otro para
 >[!NOTE]  
 > Hemos juntado los CDU23 y CDU24 en el diagrama porque el servidor genera métodos para que los asistentes puedan registrarse y también crea un evento para recoger las asistencias registradas.
 
+
 #3. DISEÑO
 Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba.
 
