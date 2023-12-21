@@ -27,11 +27,13 @@ Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba (13 de Diciembre)
 
 Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas implicados de la funcionalidad de Solicitar y firmar certificados.
 
-El diagrama realizado para el sistema de los asistentes de eventos es el siguiente:
+El diagrama realizado para el sistema de los organizadores de eventos es el siguiente:
 
 ![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/148860538/5a5750eb-75eb-411f-a01c-f151df9a751f)
 
+
 El diagrama realizado para el servidor es el siguiente:
+
 
 ![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/148860538/79083f44-a3d0-474b-ba59-130170953854)
 
