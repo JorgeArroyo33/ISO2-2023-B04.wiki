@@ -29,9 +29,12 @@ Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas imp
 
 El diagrama realizado para el sistema de los asistentes de eventos es el siguiente:
 
-![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/94e0358e-4a2a-4ae9-b9cc-41f1f5360783)
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/148860538/5a5750eb-75eb-411f-a01c-f151df9a751f)
 
-![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/72602284/c7a91370-f8e0-4083-98f8-c1218e277e09)
+El diagrama realizado para el servidor es el siguiente:
+
+![image](https://github.com/JorgeArroyo33/ISO2-2023-B04/assets/148860538/79083f44-a3d0-474b-ba59-130170953854)
+
 
 # 4. IMPLEMENTACIÓN
 Se realizó la implementación pero con algunas dificultades, ya que una vez mas, encontrábamos fallos a la hora de la sincronización de archivos entre el GitHub y el Eclipse que contiene los proyectos y módulos Maven correspondientes. Para intentar solucionar estos fallos se borraron archivos de la rama Server y Organizador que ya se habían subido en commits de iteraciones anteriores.
