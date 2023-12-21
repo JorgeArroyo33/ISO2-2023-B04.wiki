@@ -30,7 +30,7 @@ Hemos realizado un diagrama de clases de análisis para el asistente y otro para
 > Hemos juntado los CDU23 y CDU24 en el diagrama porque el servidor genera métodos para que los asistentes puedan registrarse y también crea un evento para recoger las asistencias registradas.
 
 
-#3. DISEÑO
+# 3. DISEÑO
 Hecho por Antonio Gómez, Alejandro Gijón y Alberto Córdoba.
 
 Hemos realizado el diagrama de clases de diseño de cada uno de los sistemas implicados de la funcionalidad de Confirmación asistencia.
