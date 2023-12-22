@@ -78,3 +78,6 @@ Mi opinión sobre esta práctica es que nos llevamos buenos valores de comunidad
 
 ### **¿Qué he mejorado como ingeniero de software?**
 Como ingeniero de software he aprendido la filosofía de desarrollo software, como una buena planificación hace el proyecto más sencillo en el futuro mientras que una mala puede costar mucho esfuerzo y dinero, he mejorado mis habilidades con GitHub que hasta este curso prácticamente ni lo había tocado. Pero sobre todo la capacidad de diseñar la solución un problema complejo en equipo.
+
+# Evaluación general
+Estamos todos de acuerdo en que la calificación adecuada para el proyecto debería oscilar entre 8 y 9. Consideramos que el desempeño integral del equipo ha satisfecho todos los requisitos y, lo que es más crucial, se han asimilado los conceptos y metas de la asignatura. A lo largo del período del proyecto de laboratorio, hemos experimentado desafíos y alcanzado una comprensión más amplia de los objetivos. En la wiki hemos ido documentando todos estos contratiempos y soluciones de los mismos durante el desarrollo del curso
